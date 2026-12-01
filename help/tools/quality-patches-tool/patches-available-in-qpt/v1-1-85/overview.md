@@ -49,9 +49,9 @@ role_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: b3f4fcc7d203c82c7e0e31d927941e7a9da1c1ab
+source-git-commit: a4dbf587e98e2f2f4a1dcc28e3f1ae11d4ed3f7c
 workflow-type: tm+mt
-source-wordcount: '353'
+source-wordcount: '356'
 ht-degree: 0%
 ---
 
@@ -66,11 +66,11 @@ O QPT v1.1.85 inclui os seguintes patches:
 1. **[ACP2E-5077](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5077.md)**: corrige o problema em que `customerCart` consultas simultâneas do GraphQL ou `POST /V1/carts/mine` solicitações REST criam carrinhos ativos duplicados para clientes que ainda não têm um carrinho ativo.
 1. **ACP2E-5088**: corrige o problema em que o carrinho de compras persistente de um cliente é limpo quando a sessão expira.
 1. **[ACP2E-3991](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-3991.md)**: corrige o problema em que o endereço IP do cliente não é determinado corretamente.
-1. **ACP2E-5092**: corrige o problema em que a página **[!UICONTROL Company Profile]** e a página Editar Cliente Admin exibem um erro quando um endereço de empresa salvo sem uma região posteriormente tem uma região adicionada ao seu país.
+1. **[ACP2E-5092](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5092.md)**: corrige o problema em que a página Perfil da Empresa e a página Editar Cliente Admin exibem um erro quando um endereço da empresa salvo sem uma região posteriormente tem uma região adicionada ao seu país.
 1. **ACP2E-5124**: Corrige o problema em que o botão **[!UICONTROL Import]** permanece disponível nos resultados da validação após a falha da validação quando o **[!UICONTROL Validation Strategy]** está definido como **[!UICONTROL Stop on Error]**.
 1. **AC-17456**: corrige o problema em que a edição do escopo **[!UICONTROL Global]** na página **[!UICONTROL Design Configuration]** do Painel de Administração retorna um erro *HTTP 500* no PHP 8.4 e 8.5.
 1. **ACP2E-5212**: corrige o problema em que **[!UICONTROL Quick Order]** aceita arquivos não CSV renomeados com uma extensão `.csv`.
-1. **ACP2E-5300**: Corrige o problema em que pesquisas por palavras-chave para vários números de ordem separados por espaços ou vírgulas na grade do Painel de Administração **[!UICONTROL Orders]** não retornam ordens correspondentes.
+1. **[ACP2E-5300](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5300.md)**: corrige o problema em que pesquisas por palavras-chave para vários números de ordem separados por espaços ou vírgulas na grade Pedidos do Painel de Administração não retornam pedidos correspondentes.
 1. **ACP2E-5354**: corrige o problema em que atualizar um cliente por meio da API REST faz com que um cliente associado a uma conta da empresa apareça várias vezes na grade Admin **[!UICONTROL Customers]**.
 1. **ACP2E-5208**: corrige o problema em que a seção **[!UICONTROL Requisition List]** é recarregada em cada navegação de página da Storefront, mesmo quando nenhuma alteração é feita.
 
