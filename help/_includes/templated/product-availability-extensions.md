@@ -1,8 +1,8 @@
 ---
-source-git-commit: c3c07635a41ffa8eb581e10c1d3de1fd58caa471
+source-git-commit: 69eaf8c74132fb947a1d2590ea6d0021f649868f
 workflow-type: tm+mt
-source-wordcount: '274'
-ht-degree: 18%
+source-wordcount: '254'
+ht-degree: 19%
 ---
 # Disponibilidade do produto das extensões criadas pela Adobe
 
@@ -102,8 +102,8 @@ ht-degree: 18%
       <tr>
           <td>Descoberta de produto de IA</td>
           <td>2.1.3</td>
-          <td>2.1.2</td>
-          <td>2.1.2</td>
+          <td>2.1.3</td>
+          <td>2.1.3</td>
           <td>não suportado</td>
           <td>não suportado</td>
           <td>não suportado</td>
