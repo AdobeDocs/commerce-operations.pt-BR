@@ -49,9 +49,9 @@ role_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 87f3d5af39cb1cb729726b18f3a4bbd0b7fe1fe4
+source-git-commit: 9098bc31c9700adc972b2d6cf50d0ef67c3e6e8b
 workflow-type: tm+mt
-source-wordcount: '356'
+source-wordcount: '359'
 ht-degree: 0%
 ---
 
@@ -68,7 +68,7 @@ O QPT v1.1.85 inclui os seguintes patches:
 1. **[ACP2E-3991](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-3991.md)**: corrige o problema em que o endereço IP do cliente não é determinado corretamente.
 1. **[ACP2E-5092](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5092.md)**: corrige o problema em que a página Perfil da Empresa e a página Editar Cliente Admin exibem um erro quando um endereço da empresa salvo sem uma região posteriormente tem uma região adicionada ao seu país.
 1. **ACP2E-5124**: Corrige o problema em que o botão **[!UICONTROL Import]** permanece disponível nos resultados da validação após a falha da validação quando o **[!UICONTROL Validation Strategy]** está definido como **[!UICONTROL Stop on Error]**.
-1. **AC-17456**: corrige o problema em que a edição do escopo **[!UICONTROL Global]** na página **[!UICONTROL Design Configuration]** do Painel de Administração retorna um erro *HTTP 500* no PHP 8.4 e 8.5.
+1. **[AC-17456](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/ac-17456.md)**: corrige o problema em que a edição do escopo Global na página Configuração de Design no Painel do Administrador retorna um erro HTTP 500 no PHP 8.4 e 8.5.
 1. **[ACP2E-5212](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5212.md)**: corrige o problema em que **[!UICONTROL Quick Order]** aceita arquivos não CSV renomeados com uma extensão `.csv`.
 1. **[ACP2E-5300](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5300.md)**: corrige o problema em que pesquisas por palavras-chave para vários números de ordem separados por espaços ou vírgulas na grade Pedidos do Painel de Administração não retornam pedidos correspondentes.
 1. **ACP2E-5354**: corrige o problema em que atualizar um cliente por meio da API REST faz com que um cliente associado a uma conta da empresa apareça várias vezes na grade Admin **[!UICONTROL Customers]**.
