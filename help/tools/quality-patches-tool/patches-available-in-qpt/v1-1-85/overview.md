@@ -49,7 +49,7 @@ role_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 1f388720e86b049a7fc05bfcced965ab74f239d5
+source-git-commit: b3f4fcc7d203c82c7e0e31d927941e7a9da1c1ab
 workflow-type: tm+mt
 source-wordcount: '353'
 ht-degree: 0%
@@ -61,8 +61,8 @@ Esta subseção fornece uma descrição detalhada dos problemas corrigidos pelos
 
 O QPT v1.1.85 inclui os seguintes patches:
 
+1. **[ACP2E-5075](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5075.md)**: corrige o problema em que uma regra de preço de carrinho de valor fixo com uma condição de categoria aplicava incorretamente um desconto a todos os filhos de um produto de pacote de preço dinâmico quando a regra correspondia somente ao produto pai do pacote.
 1. **[ACP2E-4929](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-4929.md)**: Corrige o problema em que os rótulos de atributo na página Comparar Produtos exibem traduções de uma exibição de repositório diferente em vez da exibição de repositório atual.
-1. **ACP2E-5075**: corrige o problema em que uma regra de preço de carrinho de valor fixo com uma condição de categoria aplicava incorretamente um desconto a todos os filhos de um produto de pacote de preço dinâmico quando a regra correspondia somente ao produto pai do pacote.
 1. **[ACP2E-5077](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5077.md)**: corrige o problema em que `customerCart` consultas simultâneas do GraphQL ou `POST /V1/carts/mine` solicitações REST criam carrinhos ativos duplicados para clientes que ainda não têm um carrinho ativo.
 1. **ACP2E-5088**: corrige o problema em que o carrinho de compras persistente de um cliente é limpo quando a sessão expira.
 1. **[ACP2E-3991](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-3991.md)**: corrige o problema em que o endereço IP do cliente não é determinado corretamente.
