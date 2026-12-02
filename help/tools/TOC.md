@@ -4,9 +4,9 @@ user-guide-description: Saiba mais sobre as diferentes ferramentas que você pod
 feature: Configuration
 nduge: true
 color: red
-source-git-commit: d7a9463a2016aa1a7ef650705be88563f74f5e87
+source-git-commit: 9c355c2f4db63865cdba7fe5a65257456598a2f4
 workflow-type: tm+mt
-source-wordcount: '11555'
+source-wordcount: '11571'
 ht-degree: 0%
 ---
 
@@ -1100,6 +1100,7 @@ ht-degree: 0%
       - [ACP2E-4741: Salvar um produto vinculado oculta outro produto da loja com estoque personalizado](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-84/acp2e-4741.md)
     - v1.1.85 {#v1-1-85}
       - [Visão geral: [!DNL Quality Patches Tool] (QPT) v1.1.85](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/overview.md)
+      - [ACP2E-5354: O cliente da conta da empresa aparece várias vezes na grade de Clientes de Administração após a atualização da API REST](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5354.md)
       - [ACP2E-5088: O carrinho de compras persistente é limpo quando a sessão do cliente expira](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5088.md)
       - [ACP2E-5124: O botão Importar está disponível nos resultados da validação após a falha na validação quando a Estratégia de Validação é Interromper em Caso de Erro](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5124.md)
       - [AC-17456: Erro HTTP 500 ao editar o escopo global na página Configuração de design no PHP 8.4 e 8.5](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/ac-17456.md)
