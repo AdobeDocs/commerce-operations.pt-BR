@@ -4,9 +4,9 @@ user-guide-description: Saiba mais sobre as diferentes ferramentas que você pod
 feature: Configuration
 nduge: true
 color: red
-source-git-commit: 9c355c2f4db63865cdba7fe5a65257456598a2f4
+source-git-commit: 5175e06accb03cbc3c2eaab1d0e349406519379f
 workflow-type: tm+mt
-source-wordcount: '11571'
+source-wordcount: '11619'
 ht-degree: 0%
 ---
 
@@ -1100,6 +1100,7 @@ ht-degree: 0%
       - [ACP2E-4741: Salvar um produto vinculado oculta outro produto da loja com estoque personalizado](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-84/acp2e-4741.md)
     - v1.1.85 {#v1-1-85}
       - [Visão geral: [!DNL Quality Patches Tool] (QPT) v1.1.85](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/overview.md)
+      - [ACP2E-5208: A seção Lista de Requisições é recarregada em cada navegação da página da Storefront sem alterações](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5208.md)
       - [ACP2E-5354: O cliente da conta da empresa aparece várias vezes na grade de Clientes de Administração após a atualização da API REST](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5354.md)
       - [ACP2E-5088: O carrinho de compras persistente é limpo quando a sessão do cliente expira](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5088.md)
       - [ACP2E-5124: O botão Importar está disponível nos resultados da validação após a falha na validação quando a Estratégia de Validação é Interromper em Caso de Erro](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-5124.md)
@@ -1113,6 +1114,8 @@ ht-degree: 0%
       - [ACP2E-4929: Os rótulos de atributo na página Comparar Produtos exibem traduções de uma visualização de loja diferente em vez da atual](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-4929.md)
     - v1.1.86 {#v1-1-86}
       - [Visão geral: [!DNL Quality Patches Tool] (QPT) v1.1.86](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/overview.md)
+      - [ACP2E-5185: A movimentação de categorias na árvore de categorias exibe um erro ou leva vários minutos quando o armazenamento tem muitas regravações de URL](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5185.md)
+      - [ACP2E-5146: O usuário administrador restrito a sites específicos não pode excluir clientes quando o cliente tem a mesma ID](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5146.md)
       - [ACP2E-5280: Os clientes encontram um erro ao fazer logon enquanto as Permissões de Categoria estão habilitadas](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5280.md)
       - [ACP2E-5248: Usuários administradores sem permissão **[!UICONTROL Edit Product Status]** veem erro de descontinuação na página **[!UICONTROL Add Product]** do PHP 8.5](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5248.md)
       - [ACP2E-5425: Os clientes recebem emails de confirmação de pedido duplicados para o mesmo pedido](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5425.md)
