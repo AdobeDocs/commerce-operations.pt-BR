@@ -18,8 +18,6 @@ feature_v2:
     internal-label: Orders
   - id: 58c984c2-e237-5c50-9718-500e40d1e82c
     internal-label: Merchandising
-  - id: 6388cf7b-8a81-5248-a1e4-7bb57bbe250f
-    internal-label: Install
   - id: 76cfaac4-e563-56dd-8938-708bf8b84956
     internal-label: Attributes
   - id: 8cd50456-5eb0-5364-922a-f14161feb828
@@ -46,9 +44,9 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: c0da5d579e08f71ef0147258a2d67793c1df5d39
+source-git-commit: f3f9ccb1effcad7baa33ffd9c758b379950f84f1
 workflow-type: tm+mt
-source-wordcount: '657'
+source-wordcount: '660'
 ht-degree: 0%
 ---
 # Visão geral: [!DNL Quality Patches Tool] (QPT) v1.1.86
@@ -81,7 +79,7 @@ O QPT v1.1.86 inclui os seguintes patches:
 1. **[ACP2E-3752](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-3752.md)**: corrige o problema em que o processamento de importação de produtos gera o erro *Aviso: Chave de matriz indefinida &quot;apply_to&quot;* quando muitas operações de importação de produtos são criadas.
 1. **ACP2E-5295**: corrige o problema em que a reindexação paralela de preços de produtos falha com o erro `Fail in child process` quando executada após o indexador **[!UICONTROL Inventory]** no mesmo processo.
 1. **ACP2E-5298**: corrige o problema em que os usuários administradores com acesso somente para visualização às regras de preço do carrinho podem gerar ou excluir códigos de cupom.
-1. **ACP2E-5333**: Corrige o problema em que a atualização de um segmento de cliente com uma condição **[!UICONTROL Total Number of Orders]** que usa o operador **[!UICONTROL is not]** e um valor de um ou mais falha com o erro `Unknown operator specified`.
+1. **[ACP2E-5333](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5333.md)**: Corrige o problema em que a atualização de um segmento de cliente com uma condição **[!UICONTROL Total Number of Orders]** que usa o operador **[!UICONTROL is not]** e um valor de um ou mais falha com o erro *Operador desconhecido especificado*.
 1. **[ACP2E-5425](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5425.md)**: corrige o problema em que os clientes recebem emails de confirmação de pedido duplicados para o mesmo pedido.
 
 Use o menu à esquerda para navegar até uma página de patch específica.
