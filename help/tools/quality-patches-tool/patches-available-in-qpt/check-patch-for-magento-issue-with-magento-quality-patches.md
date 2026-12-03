@@ -20,9 +20,9 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 28065887dc2539b1e594792cbbff3bfff146163a
+source-git-commit: a3013213045d429e3534415b035c1967d5f57d72
 workflow-type: tm+mt
-source-wordcount: '445'
+source-wordcount: '456'
 ht-degree: 0%
 ---
 # Verifique o problema do Adobe Commerce com a Ferramenta de correções de qualidade
@@ -56,7 +56,7 @@ A ferramenta tem como objetivo permitir que você faça o autoatendimento com pa
 
 ## Patches disponíveis na Ferramenta de patches de qualidade
 
-Consulte a [Ferramenta de Patches de Qualidade](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=pt-BR) em nossa documentação do desenvolvedor para obter a lista de patches disponíveis.
+Consulte a [Ferramenta de Patches de Qualidade](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html) em nossa documentação do desenvolvedor para obter a lista de patches disponíveis.
 
 ## Como instalar e usar a Ferramenta de correções de qualidade
 
@@ -68,9 +68,11 @@ Consulte o [Guia de Atualização de Software > Patches](/help/tools/quality-pat
 
 ### Como instalar e usar o QPT para Adobe Commerce na infraestrutura em nuvem
 
-Consulte [Nuvem para Adobe Commerce > Aplicar patches](https://experienceleague.adobe.com/pt-br/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) em nossa documentação do desenvolvedor para obter detalhes sobre como instalar e usar o QPT para aplicar e reverter patches no Adobe Commerce na infraestrutura em nuvem.
+Consulte [Nuvem para Adobe Commerce > Aplicar patches](https://experienceleague.adobe.com/en/docs/commerce-on-cloud/user-guide/develop/upgrade/apply-patches) em nossa documentação do desenvolvedor para obter detalhes sobre como instalar e usar o QPT para aplicar e reverter patches no Adobe Commerce na infraestrutura em nuvem.
 
 ## Leitura relacionada
 
-* [Notas de versão da Ferramenta de correções de qualidade](/help/tools/quality-patches-tool/release-notes.md) em nossa documentação do desenvolvedor.
-* [Como aplicar os patches do compositor fornecidos pelo Adobe](https://experienceleague.adobe.com/pt-br/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/how-to-apply-a-composer-patch-provided-by-magento) no _Guia de Ferramentas e Suporte da Adobe_.
+* Notas de versão da Ferramenta de correções de qualidade {#quality-patches-tool-release-notes}
+  * [Notas de versão da Ferramenta de correções de qualidade v1.0.3-1.0.26](/help/tools/quality-patches-tool/quality-patches-tool-release-notes/release-notes-1-0-x.md)
+  * [Notas de versão da Ferramenta de correções de qualidade v1.1.0-1.1.X](/help/tools/quality-patches-tool/quality-patches-tool-release-notes/release-notes-1-1-x.md)
+* [Como aplicar os patches do compositor fornecidos pelo Adobe](https://experienceleague.adobe.com/en/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/how-to-apply-a-composer-patch-provided-by-magento) no _Guia de Ferramentas e Suporte da Adobe_.
