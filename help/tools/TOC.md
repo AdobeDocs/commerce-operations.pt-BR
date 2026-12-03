@@ -4,9 +4,9 @@ user-guide-description: Saiba mais sobre as diferentes ferramentas que você pod
 feature: Configuration
 nduge: true
 color: red
-source-git-commit: 5175e06accb03cbc3c2eaab1d0e349406519379f
+source-git-commit: c0da5d579e08f71ef0147258a2d67793c1df5d39
 workflow-type: tm+mt
-source-wordcount: '11619'
+source-wordcount: '11666'
 ht-degree: 0%
 ---
 
@@ -1114,6 +1114,9 @@ ht-degree: 0%
       - [ACP2E-4929: Os rótulos de atributo na página Comparar Produtos exibem traduções de uma visualização de loja diferente em vez da atual](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-4929.md)
     - v1.1.86 {#v1-1-86}
       - [Visão geral: [!DNL Quality Patches Tool] (QPT) v1.1.86](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/overview.md)
+      - [ACP2E-5254: Os produtos adicionados à lista de requisições não aparecem quando o cliente abre a lista até que o cache seja limpo](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5254.md)
+      - [ACP2E-5094: Os carregamentos de página são mais lentos quando o conjunto de variáveis de ambiente MAGENTO_DC_*](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5094.md)
+      - [ACP2E-5221: O indexador de Permissões de Produto de Catálogo leva mais tempo quando o Pedido Rápido está habilitado nas instalações com muitas lojas e grupos de clientes](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5221.md)
       - [ACP2E-5185: A movimentação de categorias na árvore de categorias exibe um erro ou leva vários minutos quando o armazenamento tem muitas regravações de URL](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5185.md)
       - [ACP2E-5146: O usuário administrador restrito a sites específicos não pode excluir clientes quando o cliente tem a mesma ID](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5146.md)
       - [ACP2E-5280: Os clientes encontram um erro ao fazer logon enquanto as Permissões de Categoria estão habilitadas](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5280.md)
