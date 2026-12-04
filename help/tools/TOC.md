@@ -4,9 +4,9 @@ user-guide-description: Saiba mais sobre as diferentes ferramentas que você pod
 feature: Configuration
 nduge: true
 color: red
-source-git-commit: a3e881f9d27e1075d8ed830a6f6164ce34741ad8
+source-git-commit: 349378ff6a9161a76883a3dc47b9cdef8e009ebd
 workflow-type: tm+mt
-source-wordcount: '11684'
+source-wordcount: '11756'
 ht-degree: 0%
 ---
 
@@ -1116,6 +1116,10 @@ ht-degree: 0%
       - [ACP2E-4929: Os rótulos de atributo na página Comparar Produtos exibem traduções de uma visualização de loja diferente em vez da atual](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-85/acp2e-4929.md)
     - v1.1.86 {#v1-1-86}
       - [Visão geral: [!DNL Quality Patches Tool] (QPT) v1.1.86](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/overview.md)
+      - [ACP2E-5298: Usuários administradores com acesso somente para visualização às regras de preço do carrinho geram ou excluem códigos de cupom](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5298.md)
+      - [ACP2E-5295: A reindexação paralela de preço de produto falha com erro de processo filho ao ser executada após o indexador de Inventário](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5295.md)
+      - [ACP2E-5057: o GraphQL retorna os preços de opção de pacote global em vez dos preços de site quando o Escopo de Preço de Catálogo é definido como Site](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5057.md)
+      - [ACP2E-5333: Atualização do segmento do cliente com a condição Número Total de Pedidos e não há falha do operador com erro do operador Desconhecido](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5333.md)
       - [ACP2E-5254: Os produtos adicionados à lista de requisições não aparecem quando o cliente abre a lista até que o cache seja limpo](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5254.md)
       - [ACP2E-5094: Os carregamentos de página são mais lentos quando o conjunto de variáveis de ambiente MAGENTO_DC_*](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5094.md)
       - [ACP2E-5221: O indexador de Permissões de Produto de Catálogo leva mais tempo quando o Pedido Rápido está habilitado nas instalações com muitas lojas e grupos de clientes](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-86/acp2e-5221.md)
