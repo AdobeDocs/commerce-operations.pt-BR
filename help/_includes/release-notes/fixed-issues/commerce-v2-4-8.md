@@ -1320,9 +1320,9 @@ Agora, nenhum item fica visível na lista de desejos se um produto não estiver 
 
 _ACP2E-3282 - [Contribuição de código do GitHub](https://github.com/magento/magento2/commit/5184c067)_
 
-#### Produtos relacionados Selecionar tudo/Cancelar seleção de todos os problemas
+#### Produtos relacionados Select All/Unselect All Issue
 
-Anteriormente, os botões &quot;Selecionar tudo&quot;/&quot;Cancelar seleção de todos&quot; para produtos relacionados não funcionavam corretamente se um produto fosse selecionado manualmente. Após a correção, esses botões agora funcionam de forma consistente, mesmo após a seleção manual, garantindo que todos os produtos sejam selecionados ou não corretamente.
+Anteriormente, os botões &quot;Select All&quot;/&quot;Unselect All&quot; para produtos relacionados não funcionavam corretamente se um produto fosse selecionado manualmente. Após a correção, esses botões agora funcionam de forma consistente, mesmo após a seleção manual, garantindo que todos os produtos sejam selecionados ou não corretamente.
 
 _ACP2E-3286 - [Contribuição de código do GitHub](https://github.com/magento/magento2/commit/fd5cf3af)_
 
@@ -3199,7 +3199,7 @@ Agora, o módulo personalizado pode ser usado na grade de pedidos. Ocorreram err
 
 _ACP2E-2944 - [Contribuição de código do GitHub](https://github.com/magento/magento2/commit/3a7c4d17)_
 
-#### Produtos da [Nuvem] na Categoria - Adicionar Produtos - Atribuir - Selecionar Tudo
+#### [Nuvem] Produtos na Categoria - Adicionar Produtos - Atribuir - Select All
 
 Os usuários agora podem marcar ou desmarcar produtos usando o botão de alternância.
 
