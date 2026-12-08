@@ -1,7 +1,7 @@
 ---
-source-git-commit: 69eaf8c74132fb947a1d2590ea6d0021f649868f
+source-git-commit: 19c83f6dd3fc05a15ca2df5616cf5fdb70f30266
 workflow-type: tm+mt
-source-wordcount: '254'
+source-wordcount: '256'
 ht-degree: 19%
 ---
 # Disponibilidade do produto das extensões criadas pela Adobe
@@ -23,7 +23,7 @@ ht-degree: 19%
   <tbody>
       <tr>
           <td>Adobe I/O Events para Adobe Commerce</td>
-          <td>1.24.0</td>
+          <td>1.25.0</td>
           <td>1.8+</td>
           <td>1.5+</td>
           <td>1.5+</td>
@@ -49,7 +49,7 @@ ht-degree: 19%
       </tr>
       <tr>
           <td>Webhooks do Adobe Commerce</td>
-          <td>1.22.0</td>
+          <td>1.23.0</td>
           <td>1.5+</td>
           <td>1.2+</td>
           <td>1.2+</td>
@@ -69,8 +69,8 @@ ht-degree: 19%
           <td>1.0.20+</td>
           <td>1.0.20+</td>
           <td>
-              <a href="https://experienceleague.adobe.com/pt-br/docs/commerce/aem-assets-integration/get-started/configure-commerce">Compositor</a><br/>
-              <a href="https://experienceleague.adobe.com/pt-br/docs/commerce/aem-assets-integration/release-notes">Notas de versão</a><br/>
+              <a href="https://experienceleague.adobe.com/en/docs/commerce/aem-assets-integration/get-started/configure-commerce">Compositor</a><br/>
+              <a href="https://experienceleague.adobe.com/en/docs/commerce/aem-assets-integration/release-notes">Notas de versão</a><br/>
           </td>
       </tr>
       <tr>
@@ -83,7 +83,7 @@ ht-degree: 19%
           <td>1.0.0+</td>
           <td>
               <a href="https://commercemarketplace.adobe.com/magento-audiences.html">Marketplace</a><br/>
-              <a href="https://experienceleague.adobe.com/pt-br/docs/commerce-admin/customers/audience-activation#release-notes">Notas de versão</a><br/>
+              <a href="https://experienceleague.adobe.com/en/docs/commerce-admin/customers/audience-activation#release-notes">Notas de versão</a><br/>
           </td>
       </tr>
       <tr>
@@ -95,8 +95,8 @@ ht-degree: 19%
           <td>1.3.4</td>
           <td>1.3.3</td>
           <td>
-              <a href="https://experienceleague.adobe.com/pt-br/docs/commerce-admin/b2b/install">Compositor</a><br/>
-              <a href="https://experienceleague.adobe.com/pt-br/docs/commerce-admin/b2b/release-notes">Notas de versão</a><br/>
+              <a href="https://experienceleague.adobe.com/en/docs/commerce-admin/b2b/install">Compositor</a><br/>
+              <a href="https://experienceleague.adobe.com/en/docs/commerce-admin/b2b/release-notes">Notas de versão</a><br/>
           </td>
       </tr>
       <tr>
@@ -108,8 +108,8 @@ ht-degree: 19%
           <td>não suportado</td>
           <td>não suportado</td>
           <td>
-              <a href="https://experienceleague.adobe.com/pt-br/docs/commerce-admin/ai-product-discovery/prerequisites">Compositor</a><br/>
-              <a href="https://experienceleague.adobe.com/pt-br/docs/commerce-admin/ai-product-discovery/release-notes">Notas de versão</a><br/>
+              <a href="https://experienceleague.adobe.com/en/docs/commerce-admin/ai-product-discovery/prerequisites">Compositor</a><br/>
+              <a href="https://experienceleague.adobe.com/en/docs/commerce-admin/ai-product-discovery/release-notes">Notas de versão</a><br/>
           </td>
       </tr>
       <tr>
@@ -122,7 +122,7 @@ ht-degree: 19%
           <td>3.6.0</td>
           <td>
               <a href="https://commercemarketplace.adobe.com/magento-experience-platform-connector.html">Marketplace</a><br/>
-              <a href="https://experienceleague.adobe.com/pt-br/docs/commerce/data-connection/release-notes">Notas de versão</a><br/>
+              <a href="https://experienceleague.adobe.com/en/docs/commerce/data-connection/release-notes">Notas de versão</a><br/>
           </td>
       </tr>
   </tbody>
