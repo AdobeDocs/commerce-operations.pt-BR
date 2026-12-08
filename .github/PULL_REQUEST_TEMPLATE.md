@@ -1,13 +1,14 @@
 ---
-source-git-commit: 39c305ce08f4ce643f9cd54b0c59fe0ab022a143
+source-git-commit: fb7ffe67dc317e4ec1fb4f6c5b371610461722aa
 workflow-type: tm+mt
-source-wordcount: '21'
-ht-degree: 9%
-
+source-wordcount: '24'
+ht-degree: 8%
 ---
 ## Finalidade desta solicitação de pull
 
 Esta solicitação de pull (PR) ...
+
+**Tíquete JIRA associado:**
 
 ## Páginas afetadas
 
@@ -28,12 +29,12 @@ If you are fixing a GitHub issue, using the GitHub keyword format (https://help.
 
 `main` is the default branch. Merged pull requests to `main` go live on the site automatically. Any requested changes to content on the `main` branch must be related to the released codebase. Any content related to future releases goes in the `develop` branch.
 
-See Contribution guidelines (https://github.com/AdobeDocs/commerce-operations.pt-BR/blob/main/contributing.md) for more information.
+See Contribution guidelines (https://github.com/AdobeDocs/commerce-operations.en/blob/main/contributing.md) for more information.
 -->
 
 ### Destaques das novidades
 
 <!--  _OPTIONAL - REMOVE THIS SECTION IF NOT USED._
 
-If this pull request introduces changes that should be highlighted in the [What's New section](https://experienceleague.adobe.com/pt-br/docs/commerce-operations/operational-guides/home#whats-new), see _What's New highlights_ in the [Contribution guidelines](https://github.com/AdobeDocs/commerce-operations.pt-BR/blob/main/contributing.md#whats-new-highlights).
+If this pull request introduces changes that should be highlighted in the [What's New section](https://experienceleague.adobe.com/en/docs/commerce-operations/operational-guides/home#whats-new), see _What's New highlights_ in the [Contribution guidelines](https://github.com/AdobeDocs/commerce-operations.en/blob/main/contributing.md#whats-new-highlights).
 -->

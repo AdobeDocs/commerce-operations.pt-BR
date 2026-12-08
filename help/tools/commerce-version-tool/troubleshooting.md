@@ -23,9 +23,9 @@ topic_v2:
     internal-label: Troubleshooting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+source-git-commit: 26d4813c28a6b13b1e12d038748c9d22b728bb30
 workflow-type: tm+mt
-source-wordcount: '1223'
+source-wordcount: '1431'
 ht-degree: 0%
 ---
 # Solução de problemas do [!DNL Commerce Version Tool]
@@ -216,6 +216,24 @@ Se você encontrar um aviso &quot;Nenhum patch encontrado&quot;, consulte [nenhu
 - Compare o resultado com as notas de versão de patch de segurança relevantes.
 - Confirme se a base de código inspecionada corresponde ao ambiente implantado sobre o qual você pretende criar relatórios.
 - Entre em contato com o suporte da Adobe Commerce se o status desconhecido bloquear o planejamento de correção.
+
+### Status de CVE desconhecido {#unknown-cve-status}
+
+Se uma entrada CVE (Vulnerabilidades e Exposições Comuns) em `vulnerability_status` tiver o status `UNKNOWN`, [!DNL CVT] não poderá determinar se a instalação está protegida contra esse CVE. Esse status não confirma se o patch está ausente ou se a instalação está protegida.
+
+Um status CVE `UNKNOWN` pode resultar de um patch relacionado que a ferramenta não pode classificar, listado em `unknown_patches`. O código personalizado pode impedir que as verificações de detecção de patch correspondam ao código esperado.
+
+Para investigar:
+
+1. Revise `unknown_patches` e identifique o patch associado ao CVE usando o registro de patch.
+1. Verifique `warnings` se há problemas de acesso de comparação de patch ou de registro antes de investigar diferenças de código.
+1. Revise os resultados de encaminhamento e reversão de simulação em `var/log/patch_status.log` para o patch desconhecido.
+1. Compare os arquivos e as seções de código que falharam na correspondência com qualquer personalização na base de código inspecionada.
+1. Execute o relatório novamente depois de resolver o problema de detecção e revise o status do CVE.
+
+Para obter avisos e correções sobre a detecção de patches, consulte as seções anteriores sobre patches ausentes ou desconhecidos e acesso de comparação de patches. Se o status permanecer `UNKNOWN`, contate o suporte da Adobe Commerce com os detalhes listados em [Obtendo ajuda](#getting-help).
+
+Não suponha que um status de CVE desconhecido esteja relacionado a cada patch no relatório. Um patch sem CVEs mapeados a ele não pode produzir um status de CVE `UNKNOWN`, mesmo que ele apareça em `missing_patches`.
 
 ### Saída não gerada
 
