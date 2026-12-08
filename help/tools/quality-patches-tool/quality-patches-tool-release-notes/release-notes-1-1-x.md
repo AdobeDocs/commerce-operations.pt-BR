@@ -18,18 +18,18 @@ level_v2:
     internal-label: Intermediate
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 2535eb43ef1af3084472b776ca3c74fd70afa158
+source-git-commit: a570c80f48f0c86f67ab87c40a08538cf0773f20
 workflow-type: tm+mt
-source-wordcount: '30078'
+source-wordcount: '30084'
 ht-degree: 0%
 ---
-# Notas de versão
+# Notas de versão da Ferramenta de correções de qualidade v1.1.0-1.1.X
 
 O [[!DNL Quality Patches Tool]](https://github.com/magento/quality-patches) fornece patches individuais desenvolvidos pela Adobe e pela comunidade Magento Open Source. Ela permite aplicar, reverter e exibir informações gerais sobre todos os patches individuais disponíveis para a versão instalada do Adobe Commerce. Você pode aplicar patches a projetos do Adobe Commerce e do Magento Open Source, independentemente de quem os desenvolveu. Por exemplo, você pode aplicar uma correção desenvolvida pela comunidade para projetos do Adobe Commerce.
 
 >[!INFO]
 >
->Consulte [Aplicar patches](https://experienceleague.adobe.com/docs/commerce-operations/tools/quality-patches-tool/usage.html?lang=pt-BR#apply-individual-patches) para obter instruções sobre como aplicar patches aos seus projetos do Adobe Commerce. Consulte [[!DNL Quality Patches Tool]: Procurar patches](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=pt-BR) no Guia de Atualização de Software para verificar uma lista completa de patches lançados.
+>Consulte [Aplicar patches](https://experienceleague.adobe.com/docs/commerce-operations/tools/quality-patches-tool/usage.html#apply-individual-patches) para obter instruções sobre como aplicar patches aos seus projetos do Adobe Commerce. Consulte [[!DNL Quality Patches Tool]: Procurar patches](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html) no Guia de Atualização de Software para verificar uma lista completa de patches lançados.
 
 >[!INFO]
 >
@@ -214,7 +214,7 @@ O [[!DNL Quality Patches Tool]](https://github.com/magento/quality-patches) forn
 * **ACP2E-4156** (para Adobe Commerce e Magento Open Source >=2.4.8 &lt;2.4.9) - Corrige o problema em que a validação do endereço de entrega na API REST não adere à configuração de atributo definida em Administração.
 * **ACP2E-4813** (para Adobe Commerce e Magento Open Source >=2.4.6-p3 &lt;2.4.6-p15 || >=2.4.7 &lt;2.4.7-p10 || >=2.4.8 &lt;2.4.8-p5) - Corrige o problema em que os métodos de envio do USPS não estão disponíveis no check-out e as estimativas de envio estão incorretas para determinados produtos, incluindo pedidos divididos em vários pacotes.
 * **ACSD-53502** (para Adobe Commerce e Magento Open Source >=2.4.4 &lt;2.4.6) - Corrige o problema em que Adicionar ao carrinho falha intermitentemente na loja do iOS Safari devido a chamadas recursivas para o script de monitoramento do New Relic, causando recarregamentos de página.
-* Versões atualizadas: **AC-15210**, **MDVA-12304**, **ACSD-46520**, **ACSD-48627**, **ACSD-49898**, **ACSD-51291**, **ACSD-51358**, **ACSD-50815**, **ACSD-54106**, **ACSD-53636**, **ACSD-55100**, **ACSD-58008**, **ACSD-61133**, **ACSD-63286**, **ACSD-67941**, **ACSD-64546**, **ACSD-64118**, **ACSD-65822**, **ACSD-57477**, **ACSD-58108**, **ACSD-66149**, **ACSD-66404**, **ACSD-67250**, **ACSD-67686**, **,** ACP2E-4402 **,** ACP2E-4505 **,** ACP2E-4603 **,** ACP2E-4706 **&#x200B;**
+* Versões atualizadas: **AC-15210**, **MDVA-12304**, **ACSD-46520**, **ACSD-48627**, **ACSD-49898**, **ACSD-51291**, **ACSD-51358**, **ACSD-50815**, **ACSD-54106**, **ACSD-53636**, **ACSD-55100**, **ACSD-58008**, **ACSD-61133**, **ACSD-63286**, **ACSD-67941**, **ACSD-64546**, **ACSD-64118**, **ACSD-65822**, **ACSD-57477**, **ACSD-58108**, **ACSD-66149**, **ACSD-66404**, **ACSD-67250**, **ACSD-67686**, **,** ACP2E-4402 **,** ACP2E-4505 **,** ACP2E-4603 **,** ACP2E-4706 ****
 * Patches substituídos: **AC-15210**, **ACSD-58108**
 
 ## v1.1.79 {#v1-1-79}
@@ -340,19 +340,19 @@ O [[!DNL Quality Patches Tool]](https://github.com/magento/quality-patches) forn
 * **ACSD-67383** (para Adobe Commerce e Magento Open Source >=2.4.4 &lt;2.4.8) - Corrige o problema em que o uso de **[!UICONTROL Login as Customer]** com duas contas de administrador de empresa na mesma sessão causa um erro *Nenhuma entidade com cartId*.
 * **ACSD-67518** (para Adobe Commerce e Magento Open Source >=2.4.8 &lt;2.4.9) - Corrige o problema em que os relatórios avançados geram linhas de cabeçalho duplicadas quando a contagem de linhas excede o tamanho do lote.
 * **ACSD-67639** (para Adobe Commerce e Magento Open Source >=2.4.8 &lt;2.4.9) - Corrige o problema de falha ao criar um memorando de crédito para produtos agrupados com o **[!UICONTROL Dynamic Price]** definido como *Não*.
-* **ACSD-67696** (para Adobe Commerce e Magento Open Source >=2.4.4 &lt;2.4.9) - Corrige o problema em que `media_gallery` entradas não retornam no nó de produto do Cart GraphQL após uma liberação de cache.
+* **ACSD-67696** (para Adobe Commerce e Magento Open Source >=2.4.4 &lt;2.4.9) - Corrige o problema em que as entradas `media_gallery` não retornam no nó de produto do Carrinho do GraphQL após uma liberação de cache.
 * **ACSD-67946** (para Adobe Commerce e Magento Open Source >=2.4.7 &lt;2.4.9) - Corrige o problema em que as atualizações do carrinho mostram banners de erro duplicados.
 * **ACSD-68011** (para Adobe Commerce, B2B >=1.5.1 &lt;1.5.3) - Corrige o problema em que SKUs inexistentes podem ser atribuídas a um catálogo compartilhado por meio da API `/V1/sharedCatalog/:id/assignProducts` [!DNL REST].
 * **ACSD-68118** (para Adobe Commerce e Magento Open Source >=2.4.6 &lt;2.4.9) - Corrige o problema em que a consulta do GraphQL `customerCart` retorna valores de atributo de produto que não refletem o cabeçalho da loja, causando localização inconsistente.
 * **ACSD-68092** (para Adobe Commerce e Magento Open Source >=2.4.8 &lt;2.4.9) - Corrige o problema em que as opções de pacote de produtos são perdidas após vários salvamentos, devido à sincronização inadequada entre as atualizações agendadas e os dados de produto base.
-* **ACSD-67424** (para Adobe Commerce, B2B >=1.5.0 &lt;1.5.3) - Corrige o problema em que o valor `updated_at` na resposta da API `GET /carts/search` [!DNL REST] não corresponde ao valor mostrado no **[!UICONTROL Admin panel]** ao usar Aspas Negociáveis.
-* **ACSD-67187** (para Adobe Commerce, B2B >=1.5.1 &lt;1.5.3) - Corrige o problema em que os usuários administradores restritos a sites não padrão veem o erro, *Crie pelo menos um catálogo compartilhado público para continuar* e não pode acessar o botão **[!UICONTROL Add New Company]** na grade da Empresa.
+* **ACSD-67424** (para Adobe Commerce, B2B >=1.5.0 &lt;1.5.3) - Corrige o problema em que o valor `updated_at` na resposta da API `GET /carts/search` [!DNL REST] não corresponde ao valor mostrado em **[!UICONTROL Admin panel]** ao usar Aspas Negociáveis.
+* **ACSD-67187** (para Adobe Commerce, B2B >=1.5.1 &lt;1.5.3) - Corrige o problema em que os usuários administradores restritos a sites não padrão veem o erro, *Crie pelo menos um catálogo compartilhado público para continuar* e não possa acessar o botão **[!UICONTROL Add New Company]** na grade da Empresa.
 * Versões atualizadas: **ACSD-49737**, **ACSD-53750**, **ACSD-51819**, **ACSD-55566**, **ACSD-62965**, **ACSD-63323**, **ACSD-63406**, **ACSD-66139**, **ACSD-66404**, **ACSD-67659**, **ACSD-66301**
 * Patches substituídos: **ACSD-62577**, **ACSD-63325**, **ACSD-67102**
 
 ## v1.1.71 {#v1-1-71}
 
-* **ACSD-60624** (para Adobe Commerce e Magento Open Source >=2.4.4 &lt;2.4.8) - Corrige o problema em que **[!UICONTROL Upload Image]** não funciona para conteúdo vazio nas seções [!UICONTROL Image], [!UICONTROL Banner] e [!UICONTROL Slider] do Page Builder.
+* **ACSD-60624** (para Adobe Commerce e Magento Open Source >=2.4.4 &lt;2.4.8) - Corrige o problema em que **[!UICONTROL Upload Image]** não funciona para conteúdo vazio em [!UICONTROL Image], [!UICONTROL Banner] e [!UICONTROL Slider] seções no Page Builder.
 * **ACSD-67089** (para Adobe Commerce e Magento Open Source >=2.4.4 &lt;2.4.9) - Corrige o problema de paginação na API `inventory/export-stock-salable-qty`, que limita incorretamente `total_count` ao tamanho da página.
 * **ACSD-67093** (para Adobe Commerce e Magento Open Source >=2.4.8 &lt;2.4.9) - Corrige o problema em que a recuperação de pedidos por meio do GraphQL usando o filtro de intervalo de datas retorna resultados incorretos.
 * **ACSD-67459** (para Adobe Commerce e Magento Open Source >=2.4.5 &lt;2.4.9) - Corrige o problema em que produtos com descrições com mais de 65.536 caracteres não podem ser importados.
@@ -366,7 +366,7 @@ O [[!DNL Quality Patches Tool]](https://github.com/magento/quality-patches) forn
 
 * **AC-15210** (para Adobe Commerce e Magento Open Source >=2.4.6-p3 &lt;2.4.9) - Migra a integração de USPS das APIs de Ferramentas da Web desatualizadas para as novas APIs RESTful USPS.
 * **ACSD-67102** (para Adobe Commerce e Magento Open Source >=2.4.7 &lt;2.4.8) - Corrige o problema em que o back-end do Adobe Commerce carrega **[!UICONTROL Categories]** muito lentamente.
-* **ACSD-66120** (para Adobe Commerce e Magento Open Source >=2.4.4 &lt;2.4.9) - Corrige o problema em que [!DNL GraphQL] exibe incorretamente porcentagens de desconto e preços base quando os preços de catálogo estão configurados para incluir imposto.
+* **ACSD-66120** (para Adobe Commerce e Magento Open Source >=2.4.4 &lt;2.4.9) - Corrige o problema em que o [!DNL GraphQL] exibe incorretamente as porcentagens de desconto e os preços base quando os preços de catálogo são configurados para incluir imposto.
 * **ACSD-66157** (para Adobe Commerce e Magento Open Source >=2.4.5 &lt;2.4.9) - Corrige o problema em que o preço especial não entra em vigor para sites criados em fusos horários diferentes.
 * **ACSD-67659** (para Adobe Commerce e Magento Open Source >=2.4.8 &lt;2.4.9) - Corrige um problema no qual as mensagens de erro traduzidas retornam um código de erro INDEFINIDO.
 * **ACSD-67166** (para Adobe Commerce e Magento Open Source >=2.4.4 &lt;2.4.9) - Corrige o problema em que a consulta `cataloginventory_stock_status` é executada várias vezes ao carregar uma cotação na loja, causando chamadas redundantes de banco de dados.
