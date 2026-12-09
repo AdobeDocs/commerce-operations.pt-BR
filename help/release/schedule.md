@@ -52,7 +52,7 @@ Consulte os calendários a seguir para obter detalhes. As versões de acordo com
 
 <!-- The draw.io source for the following image is located here: /help/assets/release/release-calendar.drawio -->
 
-Calendário da versão de 2026 do Adobe Commerce do ![ mostrando patches de segurança e patches de segurança isolados por mês, sem patches de segurança isolados lançados em novembro ou dezembro. Segue uma tabela com as mesmas informações.](../assets/release/release-calendar.png)
+Calendário da versão de 2026 do Adobe Commerce do ![&#x200B; mostrando patches de segurança e patches de segurança isolados por mês, sem patches de segurança isolados lançados em novembro ou dezembro. Segue uma tabela com as mesmas informações.](../assets/release/release-calendar.png)
 
 +++Exibir o calendário de 2026 como uma tabela
 
