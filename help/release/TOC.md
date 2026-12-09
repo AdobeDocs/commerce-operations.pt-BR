@@ -4,10 +4,10 @@ user-guide-description: Acesse todas as informações da versão de patches e se
 feature: Release Notes
 recommendations: noDisplay, noCatalog
 nudge: true
-source-git-commit: ffc6ecc659b60ec50957942a2102f4b804a8b424
+source-git-commit: 10f9c85ddd73e1ddb8e24c709c4587ad41d3712f
 workflow-type: tm+mt
-source-wordcount: '114'
-ht-degree: 30%
+source-wordcount: '112'
+ht-degree: 31%
 ---
 
 # Informações da versão {#release}
@@ -55,7 +55,7 @@ ht-degree: 30%
 - Planejamento e políticas {#planning}
   - [Política de ciclo de vida](lifecycle-policy.md)
   - [Ações e prazos necessários para proteger ambientes Commerce](security-enforcement-policy.md)
-  - [Política mensal de patch isolado de segurança](monthly-isolated-security-patches.md)
+  - [Política de patch de segurança](security-patching-policy.md)
   - [Política de controle de versão](versioning-policy.md)
   - [Programação de lançamento](schedule.md)
 - [Recursos por versão](features.md)
@@ -64,4 +64,4 @@ ht-degree: 30%
   - [Adobe Commerce](packages/adobe-commerce.md)
   - [Magento Open Source](packages/magento-open-source.md)
 - [Atualizações da documentação](documentation-updates.md)
-- [Retornar aos Guias operacionais](https://experienceleague.adobe.com/docs/commerce-operations/operational-guides/home.html?lang=pt-BR)
+- [Retornar aos Guias operacionais](https://experienceleague.adobe.com/docs/commerce-operations/operational-guides/home.html)

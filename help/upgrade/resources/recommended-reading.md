@@ -13,9 +13,9 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+source-git-commit: 10f9c85ddd73e1ddb8e24c709c4587ad41d3712f
 workflow-type: tm+mt
-source-wordcount: '441'
+source-wordcount: '443'
 ht-degree: 2%
 ---
 # Leitura recomendada para planejamento de atualização
@@ -30,17 +30,17 @@ Continue aprendendo sobre as atualizações do Adobe Commerce usando os recursos
           <ul>
             <li><a href="https://blog.adobe.com/">Blog do Adobe</a></li>
             <li><a href="https://blog.adobe.com/">Blog de desenvolvedores do Adobe</a></li>
-            <li><a href="https://experienceleague.adobe.com/pt-br/docs/commerce-knowledge-base/kb/overview">Adobe Help Center</a></li>
-            <li><a href="https://helpx.adobe.com/br/security/security-bulletin.html">Boletim de segurança do Adobe</a></li>
+            <li><a href="https://experienceleague.adobe.com/en/docs/commerce-knowledge-base/kb/overview">Adobe Help Center</a></li>
+            <li><a href="https://www.adobe.com/trust/security/bulletins-and-advisories.html">Boletim de segurança do Adobe</a></li>
             <li><a href="https://developer.adobe.com/commerce/">Adobe Commerce no site do Adobe Developer</a></li>
-            <li><a href="https://experienceleague.adobe.com/docs/commerce-operations/release/notes/overview.html?lang=pt-BR">Notas de versão do Adobe Commerce na nuvem ou no local</a></li>
+            <li><a href="https://experienceleague.adobe.com/docs/commerce-operations/release/notes/overview.html">Notas de versão do Adobe Commerce na nuvem ou no local</a></li>
             <li><a href="https://solutionpartners.adobe.com/solution-partners.html">Portal de parceiros de soluções</a></li>
           </ul>
         </td>
       <td><strong>Ferramentas</strong>
         <p>Navegue pelas ferramentas projetadas para facilitar a localização e o uso do software Adobe Commerce.</p>
           <ul>
-            <li><a href="https://experienceleague.adobe.com/pt-br/docs/commerce-learn/tutorials/extensibility/backend-development/upgrade/uct-phpstorm">Plug-in PhpStorm da Ferramenta de Compatibilidade de Atualização</a> (vídeo)</li>
+            <li><a href="https://experienceleague.adobe.com/en/docs/commerce-learn/tutorials/extensibility/backend-development/upgrade/uct-phpstorm">Plug-in PhpStorm da Ferramenta de Compatibilidade de Atualização</a> (vídeo)</li>
             <li><a href="../upgrade-compatibility-tool/overview.md">Ferramenta de compatibilidade de atualização</a></li>
             <li><a href="https://magentocommeng.slack.com/archives/C019Y143U9F">Canal #UpgradeCompatibilityTool Slack</a></li>
             <li><a href="../../tools/quality-patches-tool/usage.md">Ferramenta Correções de qualidade</a></li>
@@ -51,9 +51,9 @@ Continue aprendendo sobre as atualizações do Adobe Commerce usando os recursos
       <td><strong>Calendários e Política</strong>
         <p>Revise os detalhes sobre as versões e políticas da Adobe Commerce.</p>
           <ul>
-            <li><a href="https://experienceleague.adobe.com/pt-br/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-eos-policy-faq">Perguntas frequentes sobre o fim do suporte ao software Adobe Commerce</a></li>
+            <li><a href="https://experienceleague.adobe.com/en/docs/support-resources/adobe-support-tools-guide/adobe-commerce-support/adobe-commerce-eos-policy-faq">Perguntas frequentes sobre o fim do suporte ao software Adobe Commerce</a></li>
             <li><a href="https://developer.adobe.com/commerce/marketplace/guides/sellers/compatibility/requirements">política do Commerce Marketplace</a></li>
-            <li><a href="https://experienceleague.adobe.com/pt-br/docs/commerce-knowledge-base/kb/faq/adobe-commerce-release-strategy-lifecycle-policy">Perguntas frequentes sobre a nova estratégia de lançamento do Adobe Commerce, política de ciclo de vida atualizada e suporte estendido</a></li>
+            <li><a href="https://experienceleague.adobe.com/en/docs/commerce-knowledge-base/kb/faq/adobe-commerce-release-strategy-lifecycle-policy">Perguntas frequentes sobre a nova estratégia de lançamento do Adobe Commerce, política de ciclo de vida atualizada e suporte estendido</a></li>
             <li><a href="https://www.adobe.com/content/dam/cc/en/legal/terms/enterprise/pdfs/Adobe-Commerce-Software-Lifecycle-Policy.pdf">Política de ciclo de vida</a></li>
             <li><a href="../../release/schedule.md">Programação de lançamento</a></li>
             <li><a href="../../release/versioning-policy.md">Tipos de versão</a></li>
@@ -74,8 +74,8 @@ Continue aprendendo sobre as atualizações do Adobe Commerce usando os recursos
         <p>Mantenha sua loja segura e operando com eficiência. Prepare-se para a atualização do Adobe Commerce consultando a ampla documentação técnica da Adobe.</p>
           <ul>
             <li><a href="recommended-upgrade-paths.md">Caminhos de atualização recomendados</a></li>
-            <li><a href="https://experienceleague.adobe.com/pt-br/docs/commerce-learn/tutorials/extensibility/backend-development/upgrade/2-4-upgrade-workshop">2.4 Gravação do workshop de atualização técnica</a></li>
-            <li><a href="https://experienceleague.adobe.com/pt-br/docs/commerce-knowledge-base/kb/troubleshooting/miscellaneous/cannot-access-the-latest-magento-commerce-pre-release">Acesso a pré-lançamentos</a></li>
+            <li><a href="https://experienceleague.adobe.com/en/docs/commerce-learn/tutorials/extensibility/backend-development/upgrade/2-4-upgrade-workshop">2.4 Gravação do workshop de atualização técnica</a></li>
+            <li><a href="https://experienceleague.adobe.com/en/docs/commerce-knowledge-base/kb/troubleshooting/miscellaneous/cannot-access-the-latest-magento-commerce-pre-release">Acesso a pré-lançamentos</a></li>
             <li><a href="../../release/beta.md">Visão geral das versões do Beta</a></li>
             <li><a href="https://developer.adobe.com/commerce/contributor/guides/code-contributions/backward-compatibility-policy">Desenvolvimento incompatível com versões anteriores</a></li>
             <li><a href="https://developer.adobe.com/commerce/php/development/backward-incompatible-changes/">Alterações incompatíveis com versões anteriores</a></li>
