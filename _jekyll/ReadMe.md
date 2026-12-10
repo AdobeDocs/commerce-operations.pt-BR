@@ -1,21 +1,9 @@
 ---
-product_v2:
-  - id: eadea719-cf89-469b-a6fd-a236a7138047
-    internal-label: Commerce
-role_v2:
-  - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
-    internal-label: Admin
-  - id: ff6a42d2-313e-452e-93a6-792e4fad9ff8
-    internal-label: Developer
-level_v2:
-  - id: d378ca77-2da1-4f39-ad92-1917fe974a38
-    internal-label: Experienced
-source-git-commit: 63e52c8451f368e2d2a36096fc11c7ead62ee94e
+source-git-commit: d02d269fd7ceb987c8f1fe5c0d809778b105e0c6
 workflow-type: tm+mt
-source-wordcount: '704'
+source-wordcount: '1014'
 ht-degree: 0%
 ---
-
 # Visão geral
 
 Este projeto usa tarefas do Rake para automatizar partes do fluxo de trabalho de documentação. A maioria das tarefas é compartilhada entre repositórios de documentos ExL Commerce e vem da gem [`adobe-comdox-exl-rake-tasks`](https://github.com/commerce-docs/adobe-comdox-exl-rake-tasks). Algumas tarefas abaixo são específicas para esse repositório.
@@ -101,6 +89,34 @@ As linhas, duplicatas, cabeçalhos de projeto de texto sem formatação, frases 
 A entrada já deve existir. Execute `bundle exec rake whatsnew_consolidated` separadamente quando quiser atualizá-lo. A tarefa de feedback não busca conteúdo remoto, lê configuração de projeto ou regenera sua entrada.
 
 Entrada ausente ou malformada falha na tarefa sem substituir uma inclusão filtrada existente. O arquivo de entrada nunca é modificado e a saída filtrada é publicada com precisão.
+
+### `check_product_availability_versions`
+
+Compara as versões de extensão e serviço em [`_data/product-availability.yml`](_data/product-availability.yml) com as notas de versão vinculadas. Use esta tarefa para atualizar os dados de disponibilidade do produto e identificar entradas que precisam de revisão manual.
+
+Somente a versão em cada linha de suporte do produto marcada `(latest)` é atualizada. As versões em todas as outras linhas de suporte permanecem inalteradas.
+
+**Uso:**
+
+```sh
+bundle exec rake check_product_availability_versions
+```
+
+A tarefa não tem argumentos e requer acesso de rede às notas de versão vinculadas. Ele verifica cada entrada em `extensions` e `services` usando sua URL `docs.Release Notes` e a linha de suporte cujo valor `core` contém `latest`.
+
+A versão atual deve conter apenas um número de versão de duas ou três partes, como `1.2` ou `1.2.3`. A tarefa solicita a URL das notas de versão com um sufixo `.md`, sem nenhum fragmento. Depois de pular o primeiro cabeçalho, ele usa o primeiro número de versão em um cabeçalho que não contém um marcador alfa ou beta.
+
+> **Observação:** ao adicionar uma nova extensão ou serviço, defina `docs.Release Notes` para uma página que inclua o número da versão mais recente em um cabeçalho após o título da página. Exemplos de títulos suportados incluem `## Version 1.2.3`, `## Live Search 4.7.2` e `### 2.15.0`. A tarefa espera os cabeçalhos da versão na ordem mais recente. Um número de versão somente no corpo de texto ou em uma tabela não pode ser detectado. Para obter exemplos, verifique a extensão existente e as entradas de serviço em [`_data/product-availability.yml`](_data/product-availability.yml) e suas notas de versão vinculadas.
+
+**Saída:**
+
+- Atualiza o `version` imediatamente após cada linha de suporte `(latest)` do produto quando a versão detectada for diferente. Esta é uma verificação de diferenças, não uma comparação de versões mais recentes.
+- Preserva outras linhas de suporte, comentários e formatação no arquivo de dados.
+- Grava `tmp/product-availability-report.md` e imprime o relatório no console, incluindo alterações de versão e entradas que precisam de revisão manual.
+
+URLs de notas de versão ausentes, versões atuais inutilizáveis, falhas de busca e notas de versão sem uma versão detectável deixam a entrada afetada inalterada e aparecem no relatório. Essas entradas não causam falha na tarefa, portanto, revise o relatório mesmo quando o comando for bem-sucedido.
+
+A tarefa atualiza apenas os dados e o relatório YAML. Isso não gera novamente a inclusão de disponibilidade do produto.
 
 ### `get_released_versions`
 
