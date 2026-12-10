@@ -13,9 +13,9 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: 0c13885f16ac339066198329f38d5c5e2d4a06d1
+source-git-commit: 10f9c85ddd73e1ddb8e24c709c4587ad41d3712f
 workflow-type: tm+mt
-source-wordcount: '649'
+source-wordcount: '653'
 ht-degree: 2%
 ---
 # [!DNL Site-Wide Analysis Tool]
@@ -47,7 +47,7 @@ Veja este [vídeo de introdução](https://www.youtube.com/watch?v=KW2R8ki_RG4) 
     Ele também inclui um gráfico histórico para rastrear como a integridade do site muda ao longo do tempo.
   - Mostra o **[!UICONTROL Security Center Widget]** que fornece links para os seguintes recursos:
     - [Conformidade de versão  [!DNL Stack]  técnica com  [!DNL end of life (EOL)]](/help/installation/system-requirements.md)
-    - [Boletim de segurança do Adobe](https://helpx.adobe.com/br/security/security-bulletin.html)
+    - [Boletim de segurança do Adobe](https://www.adobe.com/trust/security/bulletins-and-advisories.html)
     - [Recomendações de  [!DNL Security Scan Tool]](https://experienceleague.adobe.com/pt-br/docs/commerce-admin/systems/security/security-scan)
     - [[!DNL Site-Wide Analysis Tool] Recomendações de Segurança de Práticas Recomendadas](/help/tools/site-wide-analysis-tool/recommendations.md)
 
@@ -69,9 +69,9 @@ Veja este [vídeo de introdução](https://www.youtube.com/watch?v=KW2R8ki_RG4) 
 Veja insights importantes sobre seu site em um só lugar. [!DNL Site-Wide Analysis Tool] permite que você obtenha acesso direto e informações de [!UICONTROL Security Center Widget], [!DNL Upgrade Compatibility Tool] e [!DNL Managed Alerts].
 
 - **[!UICONTROL Security Center Widget]** - Exibe insights de segurança para o site.<br>
-As informações de segurança incluem [Conformidade técnica [!DNL Stack] com a versão [!DNL end of life (EOL)]](/help/installation/system-requirements.md), [Adobe Security Bulletin](https://helpx.adobe.com/br/security/security-bulletin.html), [Recommendations from the [!DNL Security Scan Tool]](https://experienceleague.adobe.com/pt-br/docs/commerce-admin/systems/security/security-scan), and [[!DNL Site-Wide Analysis Tool] Recomendações de Segurança de Práticas Recomendadas](/help/tools/site-wide-analysis-tool/recommendations.md).
+As informações de segurança incluem [Conformidade técnica [!DNL Stack] com a versão [!DNL end of life (EOL)]](/help/installation/system-requirements.md), [Adobe Security Bulletin](https://www.adobe.com/trust/security/bulletins-and-advisories.html), [Recommendations from the [!DNL Security Scan Tool]](https://experienceleague.adobe.com/pt-br/docs/commerce-admin/systems/security/security-scan), and [[!DNL Site-Wide Analysis Tool] Recomendações de Segurança de Práticas Recomendadas](/help/tools/site-wide-analysis-tool/recommendations.md).
 
-  O [[!DNL Security Scan Tool]](https://experienceleague.adobe.com/pt-br/docs/commerce-admin/systems/security/security-scan) fornece aos clientes do Adobe Commerce e do Magento Open-Source insights em tempo real sobre a postura de segurança da loja, detectando proativamente o malware e alertando-os se a loja estiver comprometida.
+  O [[!DNL Security Scan Tool]](https://experienceleague.adobe.com/pt-br/docs/commerce-admin/systems/security/security-scan) fornece aos clientes do Adobe Commerce e do Magento Open-Source informações em tempo real sobre a postura de segurança da loja, detectando proativamente o malware e alertando-os se a loja estiver comprometida.
 
 - **[[!DNL Upgrade Compatibility Tool]](../../upgrade/upgrade-compatibility-tool/overview.md)** - Verifica a instância do Adobe Commerce em relação à versão da atualização e sinaliza problemas críticos, erros e avisos para corrigir antes da atualização. A solução desses problemas simplifica o processo de atualização.&quot;
 

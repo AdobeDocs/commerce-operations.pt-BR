@@ -35,9 +35,9 @@ level_v2:
     internal-label: Experienced
 badgePaas: label="Somente Adobe Commerce na nuvem 2.4.4 - 2.4.9" type="Informative" url="https://experienceleague.adobe.com/pt-br/docs/commerce/user-guides/product-solutions" tooltip="Aplica-se somente ao Adobe Commerce na versão 2.4.4 a 2.4.9"
 nudge: true
-source-git-commit: 5cfbac0f93bc8f82c1af04057c0d9ac3b1f3abb4
+source-git-commit: 4ccfba681106c8eae3da2589dd68335293c0771f
 workflow-type: tm+mt
-source-wordcount: '2181'
+source-wordcount: '2185'
 ht-degree: 0%
 ---
 
@@ -51,7 +51,7 @@ O panorama da cibersegurança está a mudar fundamentalmente, e os mecanismos de
 
 Na Adobe, continuamos comprometidos em lidar com a evolução dos riscos e garantir que configuremos nossos clientes do Adobe Commerce na nuvem com os mais altos padrões de segurança. Isso inclui:
 
-1. Correções de segurança isoladas mensais para uma proteção mais rápida e previsível contra vulnerabilidades críticas
+1. Lançamentos mensais de patches de segurança e correções críticas de segurança isoladas para uma proteção mais rápida e previsível contra vulnerabilidades críticas
 
 2. Pacote de Patches em nuvem para Commerce, para garantir a entrega de patches e hot fixes do Adobe que melhoram a integração com ambientes em nuvem e permitem a resolução rápida de problemas críticos
 
@@ -156,8 +156,8 @@ Verifique as ações necessárias para a sua versão do Adobe Commerce na tabela
 
 | Versão atual do Adobe Commerce na nuvem | Ação necessária | Prazo |
 | --- |--- |--- |
-| Versão 2.4.4 ou 2.4.5 | Atualize para o Adobe Commerce na versão 2.4.9 (ou a versão mais recente) ou migre para o [!DNL Adobe Commerce as a Cloud Service].<br>Motivo: as versões 2.4.4 e 2.4.5 receberão apenas correções de segurança limitadas e isoladas para o aplicativo principal até 31 de maio de 2027. Isso não inclui correções de qualidade, suporte à compatibilidade para dependências de aplicativos (por exemplo, PHP) ou atualizações de dependência de plataforma. Consulte a [Política de ciclo de vida](/help/release/lifecycle-policy.md) da Adobe. | 1 de junho de 2027 |
-| Versão 2.4.6 ou 2.4.7 | Atualize para o Adobe Commerce na versão 2.4.9 (ou a versão mais recente) ou migre para o [!DNL Adobe Commerce as a Cloud Service].<br>Motivo: a versão 2.4.6 receberá suporte estendido até 30 de agosto de 2027 e receberá apenas correções de segurança limitadas e isoladas para o aplicativo principal até 31 de maio de 2028. A versão 2.4.7 receberá suporte padrão até 31 de maio de 2027 e suporte estendido até 31 de maio de 2028. Consulte a [Política de ciclo de vida](/help/release/lifecycle-policy.md) da Adobe. | 1 de junho de 2028 |
+| Versão 2.4.4 ou 2.4.5 | Atualize para o Adobe Commerce na versão 2.4.9 (ou a versão mais recente) ou migre para o [!DNL Adobe Commerce as a Cloud Service].<br>Motivo: as versões 2.4.4 e 2.4.5 receberão apenas patches de segurança isolados limitados para o aplicativo principal até 31 de maio de 2027. Isso não inclui correções de qualidade, suporte à compatibilidade para dependências de aplicativos (por exemplo, PHP) ou atualizações de dependência de plataforma. Consulte a [Política de ciclo de vida](/help/release/lifecycle-policy.md) da Adobe. | 1 de junho de 2027 |
+| Versão 2.4.6 ou 2.4.7 | Atualize para o Adobe Commerce na versão 2.4.9 (ou a versão mais recente) ou migre para o [!DNL Adobe Commerce as a Cloud Service].<br>Motivo: a versão 2.4.6 receberá suporte estendido até 31 de agosto de 2027 e receberá patches -p somente de segurança para o aplicativo principal até 31 de maio de 2028. A versão 2.4.7 receberá suporte padrão até 31 de maio de 2027 e suporte estendido até 31 de maio de 2028. Consulte a [Política de ciclo de vida](/help/release/lifecycle-policy.md) da Adobe. | 1 de junho de 2028 |
 | Versão 2.4.8 ou 2.4.9 | Nenhuma ação de atualização de versão do Adobe Commerce na nuvem é necessária. Os prazos de dependência de software de terceiros na Ação 1 ainda se aplicam.<br>Motivo: nenhum prazo foi definido. | Não se aplica |
 
 #### Etapa 2: Determinar o caminho de atualização ou migração

@@ -1,7 +1,7 @@
 ---
-source-git-commit: 28065887dc2539b1e594792cbbff3bfff146163a
+source-git-commit: 0fa8a885d45d7b1565461de3a74aa619f22fa988
 workflow-type: tm+mt
-source-wordcount: '338'
+source-wordcount: '482'
 ht-degree: 0%
 ---
 # Sobre as versões de patch de segurança do Adobe Commerce
@@ -16,13 +16,21 @@ As versões de patch de segurança também podem incluir alterações relacionad
 
 Cada versão de patch de segurança é baseada na versão anterior de patch completo. Ele contém correções de qualidade e segurança da versão anterior do patch e correções de segurança criadas entre a versão anterior do patch completo e a versão do patch de segurança.
 
-
 {{$include /help/_includes/release-notes/extended-support-policy-note.md}}
 
-## Arquivo de patch de segurança isolado
+## Correção de segurança crítica isolada
 
-Os arquivos de patch de segurança isolados são arquivos de patch autônomos e não cumulativos que incluem correções somente para uma ou mais vulnerabilidades de segurança, sem atualizações de recursos adicionais ou alterações que não sejam de segurança. Esses patches são lançados independentemente para permitir uma correção mais rápida e são incorporados ao próximo patch de segurança completo. Detalhes sobre as vulnerabilidades são fornecidos no boletim de segurança associado, que se vincula a um artigo da Base de conhecimento (KB) com instruções para aplicar o patch e informações adicionais.
+Uma correção de segurança crítica isolada é uma correção direcionada, não cumulativa, que contém uma única atualização de segurança para uma vulnerabilidade crítica com uma alta pontuação do CVSS (Common Vulnerability Scoring System). A partir de janeiro de 2027, a Adobe lançará essas correções mensalmente para as linhas de lançamento no suporte padrão ou estendido, mas somente quando essas vulnerabilidades existirem. Você pode usá-los quando não puder implantar imediatamente a versão completa do `-pN`. Uma correção aborda somente a vulnerabilidade especificada e não substitui a atualização para a versão cumulativa mais recente `-pN`. Aplica-se somente à versão `-p` imediatamente anterior da mesma linha de versão.
 
-Para aplicar um arquivo de patch de segurança isolado, os clientes devem estar na versão de patch de segurança mais recente (a versão mais recente -p) para a linha de lançamento com suporte, já que os arquivos de patch de segurança isolados são testados exclusivamente em relação a essa versão.
+Durante o período de transição somente para segurança, o Adobe Commerce 2.4.4 e 2.4.5 recebem patches de segurança isolados. O Adobe Commerce 2.4.6 recebe versões `-pN` somente de segurança, sem novas correções de qualidade.
+
+## Patch de segurança isolado
+
+Os patches de segurança isolados são arquivos de patch autônomos e não cumulativos que incluem correções para apenas uma ou mais vulnerabilidades de segurança, sem atualizações de recursos adicionais ou alterações que não sejam de segurança.
+
+
+A partir de janeiro de 2027, a Adobe lançará patches de segurança isolados apenas para o Adobe Commerce 2.4.4 e 2.4.5, depois que cada linha de lançamento entrar em seu [período de transição somente para segurança](/help/release/lifecycle-policy.md#security-only-transitional-period). As linhas de versão no suporte padrão ou estendido receberão versões de patch de segurança cumulativas mensais. Detalhes sobre as vulnerabilidades são fornecidos no boletim de segurança associado, que se vincula a um artigo da Base de conhecimento (KB) com instruções para aplicar o patch e informações adicionais.
+
+Para aplicar um patch de segurança isolado, os clientes devem estar na versão mais recente do patch de segurança (a versão mais recente do `-p`) para sua linha de lançamento, já que os patches de segurança isolados são testados exclusivamente em relação a essa versão.
 
 Consulte [Boletins e conselhos de segurança do Adobe](https://www.adobe.com/trust/security/bulletins-and-advisories.html) para encontrar as atualizações de segurança mais recentes disponíveis para o Adobe Commerce.
