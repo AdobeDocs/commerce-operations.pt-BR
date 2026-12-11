@@ -613,7 +613,7 @@ Upload de arquivo aprimorado para o componente de interface do usuário personal
 
 _ACP2E-4162 - [Contribuição de código do GitHub](https://github.com/magento/magento2/commit/ee918f0d)_
 
-#### [No Local] Pedidos/Empresas/Clientes Recém-Criados Incluídos Automaticamente no Escopo &quot;Selecionar Tudo&quot; Durante o Processo de Seleção
+#### [No Local] Pedidos/Empresas/Clientes Recém-Criados Incluídos Automaticamente no Escopo &quot;Select All&quot; Durante o Processo de seleção
 
 Correção do problema em que a seleção manual de todos os registros em uma página de grade de administração obsoleta excluía involuntariamente todos os registros ao executar ações em massa. Anteriormente, a grade alternava automaticamente para o modo &quot;selecionar tudo&quot; internamente quando o número de itens selecionados correspondia à contagem total, fazendo com que as ações em massa afetassem todos os registros, em vez de apenas os explicitamente selecionados.
 
@@ -1190,7 +1190,7 @@ A validação de dados de endereço do cliente foi aprimorada para ser mais cons
 
 _ACP2E-4223 - [Contribuição de código do GitHub](https://github.com/magento/magento2/commit/0a8c9a9a)_
 
-#### [Problema relacionado ao preço do produto na &lbrace;Cloud] na página do carrinho
+#### [Problema relacionado ao preço do produto na {Cloud] na página do carrinho
 
 Correção do problema de preço do produto no pacote na página do carrinho para lojas de várias moedas
 
@@ -1473,7 +1473,7 @@ _AC-14958 - [Problema do GitHub](https://github.com/magento/magento2/issues/3999
 
 #### Problema de incompatibilidade de estoque de produto e site do alerta de estoque de vários sites
 
-Essa correção inclui as tabelas website_id e store_id das tabelas product_alert_stock e product_alert_price na cláusula SELECT da coleção, garantindo que a grade de administração exiba o site correto no qual cada alerta foi inscrito.
+Essa correção inclui as tabelas website_id e store_id das tabelas product_alert_stock e product_alert_price na cláusula de coleta do SELECT, garantindo que a grade de administração exiba o site correto no qual cada alerta foi inscrito.
 
 _AC-15044 - [Problema do GitHub](https://github.com/magento/magento2/issues/40027) - [Contribuição de código do GitHub](https://github.com/magento/magento2/pull/40431)_
 
@@ -1681,7 +1681,7 @@ Antes da correção, as permissões de categoria não eram aplicadas corretament
 
 _ACP2E-4294 - [Contribuição de código do GitHub](https://github.com/magento/magento2/commit/c135fc3a)_
 
-#### [Problema de preço de produto de pacote na &lbrace;Cloud] em PDP e PLP
+#### [Problema de preço de produto de pacote na {Cloud] em PDP e PLP
 
 Preço do pacote O produto com preço normal é mostrado corretamente na PDP/PLP para moeda não padrão
 
@@ -1822,7 +1822,7 @@ _ACP2E-3949_
 
 #### A página de devolução de pedido da [Nuvem] para linha de produto de pacote fica desmarcada automaticamente
 
-Anteriormente, para o produto incluído Enviar juntos Retornar na exibição de grade do painel do administrador, tínhamos uma opção &quot;Selecionar itens&quot; que criava confusão para a opção Enviar juntos do produto incluído. Depois que essa correção for aplicada, para remessas de produtos agrupados, não haverá mais a opção &quot;Selecionar itens&quot;.
+Anteriormente, para o produto incluído Enviar juntos Retornar na visualização de grade do painel do administrador, tínhamos uma opção &quot;Itens de Select&quot; que criava confusão para a opção Enviar juntos do produto incluído. Depois que essa correção for aplicada, para remessas de produtos agrupados, não haverá mais a opção &quot;Itens de Select&quot;.
 
 _ACP2E-4180_
 
@@ -3332,7 +3332,7 @@ Antes da correção, ao solicitar um produto combinado com a opção &quot;Envia
 
 _ACP2E-3947 - [Contribuição de código do GitHub](https://github.com/magento/magento2/commit/2a252ae6)_
 
-#### [Código OOTB da ]Magento da &lbrace;Cloud- Problema de configuração de modelo de email
+#### [Código OOTB da ]Magento da {Cloud- Problema de configuração de modelo de email
 
 Antes da correção, ao usar o envio assíncrono de email, os emails de remessa eram inconsistentes com a ordem da loja. Agora, após a correção, a ordem de e-mail de envio da loja correta é entregue.
 
@@ -3892,7 +3892,7 @@ _ACP2E-4720 - [Contribuição de código do GitHub](https://github.com/magento/m
 
 #### Problema com a seleção de opção simples ao devolver produtos do pacote
 
-Anteriormente, antes da implementação dessa correção, para produtos de pacote com a opção de enviar itens separadamente para devoluções, o recurso &quot;Selecionar itens&quot; abria apenas o bloco pop-up pela primeira vez. Após selecionar ou fechar o bloco pop-up, ele não o abria sempre que o recurso &quot;Selecionar itens&quot; era chamado. No entanto, após a aplicação dessa correção, o problema foi resolvido e o recurso agora funciona conforme o esperado.
+Anteriormente, antes da implementação dessa correção, para pacotes de produtos com a opção de enviar itens separadamente para devoluções, o recurso &quot;Itens de Select&quot; abria apenas o bloco pop-up pela primeira vez. Após selecionar ou fechar o bloco pop-up, ele não o abria sempre que o recurso &quot;Itens de Select&quot; era chamado. No entanto, após a aplicação dessa correção, o problema foi resolvido e o recurso agora funciona conforme o esperado.
 
 _ACP2E-4407_
 
@@ -4157,7 +4157,7 @@ _ACP2E-4226_
 
 #### Não é possível navegar entre sites na visualização da Atualização da programação
 
-Antes dessa correção, a visualização da atualização agendada falhava ao tentar visualizar o conteúdo de lojas com domínios personalizados. Após essa correção, os domínios de armazenamento personalizados podem ser visualizados como estão e navegados no iframe de visualização. A correção abrange produtos, categorias, páginas do CMS e blocos do CMS, além de oferecer suporte a links de navegação usando as marcas de marcação `{{store url}}`, conforme documentado em [Variáveis e Marcas de Marcação do Adobe Commerce](https://experienceleague.adobe.com/pt-br/docs/commerce-admin/systems/variables/markup-tags).
+Antes dessa correção, a visualização da atualização agendada falhava ao tentar visualizar o conteúdo de lojas com domínios personalizados. Após essa correção, os domínios de armazenamento personalizados podem ser visualizados como estão e navegados no iframe de visualização. A correção abrange produtos, categorias, páginas do CMS e blocos do CMS, além de oferecer suporte a links de navegação usando as marcas de marcação `{{store url}}`, conforme documentado em [Variáveis e Marcas de Marcação do Adobe Commerce](https://experienceleague.adobe.com/en/docs/commerce-admin/systems/variables/markup-tags).
 
 _ACP2E-4308 - [Contribuição de código do GitHub](https://github.com/magento/magento2/commit/0a3b7032)_
 
