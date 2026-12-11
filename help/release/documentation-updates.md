@@ -5,8 +5,8 @@ TQID: 'https://experienceleague.adobe.com/ZPz09-WXfFBUHpCGlYefQbg60BrE0rhV2bYbw8
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
     internal-label: Commerce
-last-update: 2026-12-02
-source-git-commit: f1b1a3a2bac5cf83998ad36603ff54bcc3530b4f
+last-update: 2026-12-10
+source-git-commit: f0374a46900b9f52af3f734fb21b28097dc3bda7
 workflow-type: tm+mt
 source-wordcount: '294'
 ht-degree: 0%
@@ -14,15 +14,15 @@ ht-degree: 0%
 
 # Atualizações da documentação
 
-Esta página lista atualizações da documentação técnica da Adobe Commerce no [Adobe Experience League](https://experienceleague.adobe.com/pt-br/docs/commerce) e no [Adobe Developer](https://developer.adobe.com/commerce/docs/). Use essas listas para encontrar novos tópicos, orientações revisadas e melhorias feitas em resposta aos comentários dos leitores.
+Esta página lista atualizações da documentação técnica da Adobe Commerce no [Adobe Experience League](https://experienceleague.adobe.com/en/docs/commerce) e no [Adobe Developer](https://developer.adobe.com/commerce/docs/). Use essas listas para encontrar novos tópicos, orientações revisadas e melhorias feitas em resposta aos comentários dos leitores.
 
-As alterações orientadas por feedback abordam sugestões ou problemas levantados pelos leitores, como instruções pouco claras, detalhes ausentes ou informações imprecisas. Por exemplo, o feedback levou a correções sobre o suporte para produtos agrupados na [documentação de recomendações do produto](https://experienceleague.adobe.com/pt-br/docs/commerce/product-recommendations/boundaries-limits).
+As alterações orientadas por feedback abordam sugestões ou problemas levantados pelos leitores, como instruções pouco claras, detalhes ausentes ou informações imprecisas. Por exemplo, o feedback levou a correções sobre o suporte para produtos agrupados na [documentação de recomendações do produto](https://experienceleague.adobe.com/en/docs/commerce/product-recommendations/boundaries-limits).
 
 ## Fornecer feedback
 
 Seus comentários ajudam a melhorar a documentação. Você pode contribuir das seguintes maneiras:
 
-* Na Adobe Experience League, use a área de feedback na barra lateral direita ou na parte inferior da página em telas estreitas. Clique no botão para cima ou para baixo para classificar o tópico e revelar o campo de comentário opcional. Para deixar um comentário, insira seu feedback e clique em **[!UICONTROL Submit]**. Consulte o [Guia do colaborador do Adobe Docs na Adobe Experience League](https://experienceleague.adobe.com/pt-br/docs/contributor/contributor-guide/introduction) para obter instruções sobre como relatar problemas e sugerir edições.
+* Na Adobe Experience League, use a área de feedback na barra lateral direita ou na parte inferior da página em telas estreitas. Clique no botão para cima ou para baixo para classificar o tópico e revelar o campo de comentário opcional. Para deixar um comentário, insira seu feedback e clique em **[!UICONTROL Submit]**. Consulte o [Guia do colaborador do Adobe Docs na Adobe Experience League](https://experienceleague.adobe.com/en/docs/contributor/contributor-guide/introduction) para obter instruções sobre como relatar problemas e sugerir edições.
 * No Adobe Developer, use o repositório GitHub público vinculado a partir do tópico para relatar um problema de documentação ou sugerir uma edição. Consulte [Contribuições à documentação do Adobe Developer](https://developer.adobe.com/commerce/contributor/guides/doc-contributions/) para obter instruções.
 
 Inclua o URL do tópico e descreva o que não está claro, ausente ou incorreto para que a equipe de documentação possa entender sua sugestão.
