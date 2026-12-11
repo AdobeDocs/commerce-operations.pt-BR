@@ -35,12 +35,12 @@ O QPT é destinado à resolução de problemas direcionados, não à manutençã
 
 A QPT não substitui atualizações do Adobe Commerce, procedimentos de atualização de segurança ou desenvolvimento personalizado.
 
-Assista ao [vídeo técnico](https://experienceleague.adobe.com/docs/commerce-learn/tutorials/tools/quality-patch-tool.html) para saber como usar a Ferramenta de correção de qualidade.
+Assista ao [vídeo técnico](https://experienceleague.adobe.com/docs/commerce-learn/tutorials/tools/quality-patch-tool.html?lang=pt-BR) para saber como usar a Ferramenta de correção de qualidade.
 
 >[!INFO]
 >
 >Consulte [Aplicar patches individuais](#apply-individual-patches) para obter instruções sobre como aplicar patches aos seus projetos do Adobe Commerce.
->Consulte [[!DNL Quality Patches Tool]: Pesquise por patches](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html) para exibir patches lançados e suas versões do Adobe Commerce com suporte.
+>Consulte [[!DNL Quality Patches Tool]: Pesquise por patches](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=pt-BR) para exibir patches lançados e suas versões do Adobe Commerce com suporte.
 
 >[!WARNING]
 >
@@ -89,7 +89,7 @@ Os patches disponíveis são determinados por:
 
 | Tipo | Descrição |
 |--- |--- |
-| Opcional | Todos os patches do pacote [!DNL Quality Patches Tool] e do [Guia de Infraestrutura do Commerce on Cloud > Aplicar patches](https://experienceleague.adobe.com/docs/commerce-cloud-service/user-guide/develop/upgrade/apply-patches.html) são opcionais para instalações do Adobe Commerce. |
+| Opcional | Todos os patches do pacote [!DNL Quality Patches Tool] e do [Guia de Infraestrutura do Commerce on Cloud > Aplicar patches](https://experienceleague.adobe.com/docs/commerce-cloud-service/user-guide/develop/upgrade/apply-patches.html?lang=pt-BR) são opcionais para instalações do Adobe Commerce. |
 | Obsoleto | Um patch que não é mais recomendado para uso e que normalmente foi substituído por um patch alternativo. Se você tiver aplicado o patch, recomendamos que o reverta. Após a reversão do patch, ele é removido da tabela de status. |
 
 ### Status do patch
@@ -112,7 +112,7 @@ Os patches disponíveis são determinados por:
 
 >[!WARNING]
 >
->Teste patches em um ambiente de desenvolvimento ou de preparo antes de implantar na produção. Crie um backup antes de aplicar os patches. Consulte [Fazer backup e reverter sistema de arquivos, mídia e banco de dados](https://experienceleague.adobe.com/docs/commerce-operations/installation-guide/tutorials/backup.html).
+>Teste patches em um ambiente de desenvolvimento ou de preparo antes de implantar na produção. Crie um backup antes de aplicar os patches. Consulte [Fazer backup e reverter sistema de arquivos, mídia e banco de dados](https://experienceleague.adobe.com/docs/commerce-operations/installation-guide/tutorials/backup.html?lang=pt-BR).
 
 Antes de aplicar um patch, analise a descrição do patch para determinar se o problema afeta seu ambiente.
 
@@ -142,7 +142,7 @@ Depois de aplicar um patch, limpe o cache antes de validar as alterações:
 
 >[!WARNING]
 >
->Teste a reversão de patch em um ambiente de desenvolvimento ou de preparo antes de implantar na produção. Crie um backup antes de reverter os patches. Consulte [Fazer backup e reverter sistema de arquivos, mídia e banco de dados](https://experienceleague.adobe.com/docs/commerce-operations/installation-guide/tutorials/backup.html).
+>Teste a reversão de patch em um ambiente de desenvolvimento ou de preparo antes de implantar na produção. Crie um backup antes de reverter os patches. Consulte [Fazer backup e reverter sistema de arquivos, mídia e banco de dados](https://experienceleague.adobe.com/docs/commerce-operations/installation-guide/tutorials/backup.html?lang=pt-BR).
 
 Para reverter um único patch, execute o seguinte comando, onde `ACP2E-XXXX` é a ID do patch especificada na tabela de status:
 

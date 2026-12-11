@@ -52,4 +52,4 @@ Depois de instalar a ferramenta, você pode verificar os patches disponíveis e 
 * Notas de versão da Ferramenta de correções de qualidade {#quality-patches-tool-release-notes}
   * [Notas de versão da Ferramenta de correções de qualidade v1.0.3-1.0.26](/help/tools/quality-patches-tool/quality-patches-tool-release-notes/release-notes-1-0-x.md)
   * [Notas de versão da Ferramenta de correções de qualidade v1.1.0-1.1.X](/help/tools/quality-patches-tool/quality-patches-tool-release-notes/release-notes-1-1-x.md)
-  * [[!DNL Quality Patches Tool]: Procurar patches](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html)
+  * [[!DNL Quality Patches Tool]: Procurar patches](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html?lang=pt-BR)
