@@ -19,26 +19,32 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: a3013213045d429e3534415b035c1967d5f57d72
+source-git-commit: 5219b4574e819db7cb72abdbdfbe30a562e9120c
 workflow-type: tm+mt
-source-wordcount: '237'
+source-wordcount: '311'
 ht-degree: 0%
 ---
 # [!DNL Quality Patches Tool]: Uma ferramenta de autoatendimento para patches de qualidade
 
-O [!DNL Quality Patches Tool] permite aplicar, reverter e exibir informações gerais sobre patches de qualidade disponíveis para a sua versão instalada do Adobe Commerce (local e na infraestrutura em nuvem) ou do Magento Open Source.
+O [!DNL Quality Patches Tool] permite localizar, aplicar, reverter e revisar patches de qualidade disponíveis para a sua versão instalada do Adobe Commerce (infraestrutura local ou em nuvem) ou do Magento Open Source.
 
-A ferramenta fornece uma resolução de problemas de autoatendimento mais rápida, permitindo que você aplique facilmente patches sugeridos pelo Suporte da Adobe Commerce para problemas que você possa ter com o Adobe Commerce.
+A ferramenta permite uma resolução de problemas de autoatendimento mais rápida, ajudando você a aplicar patches sugeridos pelo Suporte da Adobe Commerce para problemas que afetam sua instalação.
+
+A QPT complementa o ciclo normal de lançamento do Adobe Commerce. Ele distribui um conjunto focado de correções selecionadas para grande impacto na base de comerciantes, fora das versões programadas dos produtos.
+
+Correções de erros individuais podem não estar disponíveis através do QPT. A ferramenta é destinada à resolução de problemas específicos, não à manutenção contínua. Para obter uma estratégia de correção de qualidade a longo prazo, atualize para a versão mais recente compatível do Adobe Commerce.
+
+Os patches QPT tratam de problemas de qualidade e não substituem as atualizações de segurança necessárias. Antes de aplicar um patch, mantenha sua instalação atualizada com a versão de patch de segurança aplicável e siga a [política de patch de segurança da Adobe Commerce](/help/release/security-patching-policy.md).
 
 >[!NOTE]
 >
->Você deve usar a ferramenta para obter as correções de qualidade necessárias, conforme necessário, somente caso a caso, e não como uma abordagem de longo prazo para manter o código Adobe Commerce e Magento Open Source. A atualização para a versão mais recente do Adobe Commerce ou Magento Open Source ainda é o melhor método para resolver problemas de qualidade e deve ser priorizada.
+>Use o QPT para resolver problemas específicos de qualidade caso a caso. Priorize a atualização para a versão mais recente compatível do Adobe Commerce ou Magento Open Source para resolver problemas de qualidade e manter sua instalação.
 
 ## Obter e usar o [!DNL Quality Patches Tool]
 
-A ferramenta está disponível como um pacote de compositor. Para o Adobe Commerce na infraestrutura em nuvem, o pacote está incluído no pacote ECE-Tools.
+A ferramenta está disponível como um pacote do Composer. Para o Adobe Commerce na infraestrutura em nuvem, o pacote está incluído no pacote ECE-Tools.
 
-Após instalar a ferramenta, você pode verificar os patches disponíveis e aplicá-los ou revertê-los a qualquer momento.
+Depois de instalar a ferramenta, você pode verificar os patches disponíveis e aplicá-los ou revertê-los conforme necessário.
 
 ## Leitura relacionada
 
@@ -46,3 +52,4 @@ Após instalar a ferramenta, você pode verificar os patches disponíveis e apli
 * Notas de versão da Ferramenta de correções de qualidade {#quality-patches-tool-release-notes}
   * [Notas de versão da Ferramenta de correções de qualidade v1.0.3-1.0.26](/help/tools/quality-patches-tool/quality-patches-tool-release-notes/release-notes-1-0-x.md)
   * [Notas de versão da Ferramenta de correções de qualidade v1.1.0-1.1.X](/help/tools/quality-patches-tool/quality-patches-tool-release-notes/release-notes-1-1-x.md)
+  * [[!DNL Quality Patches Tool]: Procurar patches](https://experienceleague.adobe.com/tools/commerce-quality-patches/index.html)
