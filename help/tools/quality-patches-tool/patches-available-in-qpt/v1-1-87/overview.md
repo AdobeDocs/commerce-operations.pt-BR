@@ -55,7 +55,7 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 74491ec5d49be7a774bb3af0246e4e36d2e2391f
+source-git-commit: 624acd40ee824e852a0a1418675a35197567bafc
 workflow-type: tm+mt
 source-wordcount: '754'
 ht-degree: 0%
@@ -72,7 +72,7 @@ O QPT v1.1.87 inclui os seguintes patches:
 1. **ACP2E-5257**: corrige o problema em que a adição de um produto ao carrinho é lenta para clientes que usam catálogos compartilhados, especialmente em lojas com grandes catálogos de produtos ou muitas atribuições de catálogos compartilhados.
 1. **ACP2E-5278**: corrige o problema em que a exportação de grandes conjuntos de dados para [!DNL Advanced Reporting] falha.
 1. **ACP2E-5305**: Corrige o problema em que um erro de descontinuação do PHP 8.5 aparece ao criar ou editar uma alíquota de imposto.
-1. **ACP2E-5320**: corrige o problema em que uma atualização parcial de conta de cliente por meio da API redefine os atributos do cliente com valores padrão, mesmo quando esses atributos não estão incluídos na solicitação.
+1. **[ACP2E-5320](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5320.md)**: corrige o problema em que uma atualização parcial de conta de cliente por meio da API redefine os atributos do cliente com valores padrão, mesmo quando esses atributos não estão incluídos na solicitação.
 1. **ACP2E-5346**: corrige o problema em que a mutação do GraphQL `updateCustomerV2` demora mais para responder à medida que a contagem de endereços salvos de um cliente aumenta, mesmo quando a atualização altera apenas um campo de conta.
 1. **ACP2E-5367**: corrige o problema em que visitantes convidados correspondentes a um segmento de cliente causam uma fragmentação desnecessária do **[!UICONTROL Full Page Cache]**.
 1. **ACP2E-5375**: corrige o problema em que atualizações simultâneas em assinaturas para a mesma tabela de banco de dados podem falhar com um deadlock do banco de dados ou um *gatilho já existe* erro.
