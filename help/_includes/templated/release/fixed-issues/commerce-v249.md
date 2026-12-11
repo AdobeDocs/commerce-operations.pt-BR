@@ -613,7 +613,7 @@ Upload de arquivo aprimorado para o componente de interface do usuário personal
 
 _ACP2E-4162 - [Contribuição de código do GitHub](https://github.com/magento/magento2/commit/ee918f0d)_
 
-#### [No Local] Pedidos/Empresas/Clientes Recém-Criados Incluídos Automaticamente no Escopo &quot;Selecionar Tudo&quot; Durante o Processo de Seleção
+#### [No Local] Pedidos/Empresas/Clientes Recém-Criados Incluídos Automaticamente no Escopo &quot;Select All&quot; Durante o Processo de seleção
 
 Correção do problema em que a seleção manual de todos os registros em uma página de grade de administração obsoleta excluía involuntariamente todos os registros ao executar ações em massa. Anteriormente, a grade alternava automaticamente para o modo &quot;selecionar tudo&quot; internamente quando o número de itens selecionados correspondia à contagem total, fazendo com que as ações em massa afetassem todos os registros, em vez de apenas os explicitamente selecionados.
 
@@ -1473,7 +1473,7 @@ _AC-14958 - [Problema do GitHub](https://github.com/magento/magento2/issues/3999
 
 #### Problema de incompatibilidade de estoque de produto e site do alerta de estoque de vários sites
 
-Essa correção inclui as tabelas website_id e store_id das tabelas product_alert_stock e product_alert_price na cláusula SELECT da coleção, garantindo que a grade de administração exiba o site correto no qual cada alerta foi inscrito.
+Essa correção inclui as tabelas website_id e store_id das tabelas product_alert_stock e product_alert_price na cláusula de coleta do SELECT, garantindo que a grade de administração exiba o site correto no qual cada alerta foi inscrito.
 
 _AC-15044 - [Problema do GitHub](https://github.com/magento/magento2/issues/40027) - [Contribuição de código do GitHub](https://github.com/magento/magento2/pull/40431)_
 
@@ -1822,7 +1822,7 @@ _ACP2E-3949_
 
 #### A página de devolução de pedido da [Nuvem] para linha de produto de pacote fica desmarcada automaticamente
 
-Anteriormente, para o produto incluído Enviar juntos Retornar na exibição de grade do painel do administrador, tínhamos uma opção &quot;Selecionar itens&quot; que criava confusão para a opção Enviar juntos do produto incluído. Depois que essa correção for aplicada, para remessas de produtos agrupados, não haverá mais a opção &quot;Selecionar itens&quot;.
+Anteriormente, para o produto incluído Enviar juntos Retornar na visualização de grade do painel do administrador, tínhamos uma opção &quot;Itens de Select&quot; que criava confusão para a opção Enviar juntos do produto incluído. Depois que essa correção for aplicada, para remessas de produtos agrupados, não haverá mais a opção &quot;Itens de Select&quot;.
 
 _ACP2E-4180_
 
@@ -3892,7 +3892,7 @@ _ACP2E-4720 - [Contribuição de código do GitHub](https://github.com/magento/m
 
 #### Problema com a seleção de opção simples ao devolver produtos do pacote
 
-Anteriormente, antes da implementação dessa correção, para produtos de pacote com a opção de enviar itens separadamente para devoluções, o recurso &quot;Selecionar itens&quot; abria apenas o bloco pop-up pela primeira vez. Após selecionar ou fechar o bloco pop-up, ele não o abria sempre que o recurso &quot;Selecionar itens&quot; era chamado. No entanto, após a aplicação dessa correção, o problema foi resolvido e o recurso agora funciona conforme o esperado.
+Anteriormente, antes da implementação dessa correção, para pacotes de produtos com a opção de enviar itens separadamente para devoluções, o recurso &quot;Itens de Select&quot; abria apenas o bloco pop-up pela primeira vez. Após selecionar ou fechar o bloco pop-up, ele não o abria sempre que o recurso &quot;Itens de Select&quot; era chamado. No entanto, após a aplicação dessa correção, o problema foi resolvido e o recurso agora funciona conforme o esperado.
 
 _ACP2E-4407_
 
