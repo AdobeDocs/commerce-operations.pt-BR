@@ -55,9 +55,9 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 4a626a71013be5e53d4b5fa65ca2f2ce3bb252d5
+source-git-commit: 5623ad9b0cf590284a92b1bdb3a232f33aa37d8b
 workflow-type: tm+mt
-source-wordcount: '754'
+source-wordcount: '758'
 ht-degree: 0%
 ---
 # Visão geral: [!DNL Quality Patches Tool] (QPT) v1.1.87
@@ -71,21 +71,21 @@ O QPT v1.1.87 inclui os seguintes patches:
 1. **ACP2E-5252**: corrige o problema em que salvar um produto para uma exibição de loja específica como um usuário Administrador com permissões limitadas pode desabilitar o produto, mesmo que seu status esteja configurado no escopo global e não tenha sido alterado.
 1. **[ACP2E-5257](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5257.md)**: corrige o problema em que a adição de um produto ao carrinho é lenta para clientes que usam Catálogos Compartilhados, especialmente em lojas com grandes catálogos de produtos ou muitas atribuições de Catálogos Compartilhados.
 1. **ACP2E-5278**: corrige o problema em que a exportação de grandes conjuntos de dados para [!DNL Advanced Reporting] falha.
+1. **[ACP2E-5346](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5346.md)**: corrige o problema em que a mutação do GraphQL updateCustomerV2 demora mais para responder à medida que a contagem de endereços salvos de um cliente aumenta, mesmo quando a atualização altera apenas um campo de conta.
 1. **[ACP2E-5305](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5305.md)**: Corrige o problema em que um erro de descontinuação do PHP 8.5 aparece ao criar ou editar uma alíquota de imposto.
 1. **[ACP2E-5320](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5320.md)**: corrige o problema em que uma atualização parcial de conta de cliente por meio da API redefine os atributos do cliente com valores padrão, mesmo quando esses atributos não estão incluídos na solicitação.
-1. **ACP2E-5346**: corrige o problema em que a mutação do GraphQL `updateCustomerV2` demora mais para responder à medida que a contagem de endereços salvos de um cliente aumenta, mesmo quando a atualização altera apenas um campo de conta.
-1. **ACP2E-5367**: corrige o problema em que visitantes convidados correspondentes a um segmento de cliente causam uma fragmentação desnecessária do **[!UICONTROL Full Page Cache]**.
+1. **[ACP2E-5367](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5367.md)**: corrige um problema em que visitantes convidados correspondentes a um Segmento de Cliente causavam fragmentação desnecessária do Cache de Página Completa.
 1. **ACP2E-5375**: corrige o problema em que atualizações simultâneas em assinaturas para a mesma tabela de banco de dados podem falhar com um deadlock do banco de dados ou um *gatilho já existe* erro.
-1. **ACP2E-5379**: corrige o problema em que a visualização de um modelo de email com variáveis gera um erro.
+1. **[ACP2E-5379](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5379.md)**: corrige o problema em que a visualização de um modelo de email com variáveis gera um erro.
 1. **ACP2E-5390**: corrige problemas com o gerenciamento de URLs de categoria, incluindo caminhos desatualizados de URLs de armazenamento após alterações de chave de URL, atualizações incorretas de caminho de URL ao redefinir chaves de URL para **[!UICONTROL Use Default Value]**, falhas ao mover categorias em armazenamentos com um grande número de substituições de URL e recálculos de caminho de URL ausentes para categorias movidas e suas subcategorias.
 1. **ACP2E-5326**: corrige o problema em que a reversão da chave de URL de uma categoria pai para seu valor padrão em uma exibição de repositório deixa caminhos de URL de subcategoria substituídos, mesmo quando correspondem aos valores usados para todas as exibições de repositório, a menos que uma subcategoria tenha sua própria substituição de chave de URL.
 1. **ACP2E-5411**: corrige o problema em que os tokens de acesso ativos de um usuário da empresa são revogados inesperadamente quando salvam as informações da conta.
 1. **ACP2E-5441**: corrige o problema em que os preços dos produtos GraphQL são retornados sem impostos quando **[!UICONTROL Display Product Prices in Catalog]** e **[!UICONTROL Display Shipping Amount]** são definidos como `Including Tax`.
-1. **ACP2E-5457**: corrige o problema em que os clientes não podem concluir o check-out de produtos quando o **[!UICONTROL Manage Stock]** está desabilitado durante o processamento de pedido simultâneo.
+1. **[ACP2E-5457](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5457.md)**: corrige o problema em que os clientes não podem concluir o check-out de produtos quando o **[!UICONTROL Manage Stock]** está desabilitado durante o processamento de pedido simultâneo.
 1. **ACP2E-5477**: corrige o problema em que a atualização de um catálogo compartilhado pode resultar em um tempo limite de espera de bloqueio enquanto as permissões de categoria são processadas simultaneamente.
 1. **ACP2E-5496**: corrige o problema em que o check-out exibe a taxa de remessa original em vez do valor de remessa negociado de US$ 0,00 no resumo do pedido de uma cotação negociável.
 1. **ACP2E-5498**: corrige o problema em que as solicitações do GraphQL para definir endereços de cobrança ou de remessa em um carrinho são rejeitadas quando o número de telefone é omitido, mesmo quando **[!UICONTROL Show Telephone]** está definido como `Optional`.
-1. **ACP2E-5510**: Corrige o problema em que a alternância de um indexador de **[!UICONTROL Update on Save]** para **[!UICONTROL Update by Schedule]** falha com um erro de que uma tabela de log de alterações necessária está ausente.
+1. **[ACP2E-5510](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5510.md)**: Corrige o problema em que a alternância de um indexador de **[!UICONTROL Update on Save]** para **[!UICONTROL Update by Schedule]** falha com um erro de que uma tabela de log de alterações necessária está ausente.
 1. **ACP2E-5522**: corrige o problema em que a mutação do GraphQL `updateCustomerV2` não salva os valores de atributos personalizados do cliente para clientes em sites não padrão quando o cabeçalho `X-Adobe-Company` é incluído na solicitação.
 1. **ACP2E-5532**: corrige o problema em que as operações do carrinho do GraphQL respondem lentamente em lojas que têm muitos segmentos de clientes e descontos de regra de preço de carrinho com base em segmentos de clientes e não são atualizadas quando os produtos qualificados são adicionados ou removidos do carrinho.
 1. **ACP2E-3493**: corrige o problema em que as aspas persistentes expiradas não são apagadas quando o trabalho cron `persistent_clear_expired` é executado.
