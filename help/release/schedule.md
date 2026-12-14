@@ -1,6 +1,6 @@
 ---
 title: Programação de lançamento de patches
-description: Saiba quando a Adobe planeja lançar patches de segurança mensais, correções de segurança isoladas e outros patches para cada linha de versão do Adobe Commerce compatível.
+description: Saiba quando a Adobe planeja lançar patches de segurança mensais, correções críticas de segurança isoladas e outros patches para cada linha de versão do Adobe Commerce compatível.
 exl-id: ae1e09cd-966f-44a3-9e4d-b90bb838429d
 product_v2:
   - id: eadea719-cf89-469b-a6fd-a236a7138047
@@ -13,9 +13,9 @@ role_v2:
 level_v2:
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: c5e6aef5f744a04cbdfc0e7373150e1161875c45
+source-git-commit: 9fc4df3f46ed65affd2994085f784a795bd3b35d
 workflow-type: tm+mt
-source-wordcount: '1000'
+source-wordcount: '1027'
 ht-degree: 3%
 ---
 
@@ -27,7 +27,7 @@ O objetivo deste cronograma é fornecer datas para quando a Adobe planeja anunci
 
 >[!NOTE]
 >
->Para saber mais sobre novos recursos, infraestrutura em nuvem e versões de extensibilidade, consulte a documentação da versão dos [Serviços da Adobe Commerce](https://experienceleague.adobe.com/pt-br/docs/commerce/user-guides/release-information/release-notes-all).
+>Para saber mais sobre novos recursos, infraestrutura em nuvem e versões de extensibilidade, consulte a documentação da versão dos [Serviços da Adobe Commerce](https://experienceleague.adobe.com/en/docs/commerce/user-guides/release-information/release-notes-all).
 
 Além dos patches de qualidade, segurança e beta agendados listados nesta página, a Adobe fornece acesso a [patches individuais](versioning-policy.md#individual-patch) por meio da [Ferramenta de Patches de Qualidade](../tools/quality-patches-tool/usage.md). A ferramenta permite aplicar, reverter e exibir informações gerais sobre todos os patches individuais disponíveis para a versão instalada do Adobe Commerce.
 
@@ -52,7 +52,7 @@ Consulte os calendários a seguir para obter detalhes. As versões de acordo com
 
 <!-- The draw.io source for the following image is located here: /help/assets/release/release-calendar.drawio -->
 
-Calendário da versão de 2026 do Adobe Commerce do ![&#x200B; mostrando patches de segurança e patches de segurança isolados por mês, sem patches de segurança isolados lançados em novembro ou dezembro. Segue uma tabela com as mesmas informações.](../assets/release/release-calendar.png)
+Calendário da versão de 2026 do Adobe Commerce do ![ mostrando patches de segurança e patches de segurança isolados por mês, sem patches de segurança isolados lançados em novembro ou dezembro. Segue uma tabela com as mesmas informações.](../assets/release/release-calendar.png)
 
 +++Exibir o calendário de 2026 como uma tabela
 
@@ -85,22 +85,22 @@ O calendário de versão do ![2027 Adobe Commerce que mostra patches de seguran�
 
 +++Exibir o calendário de 2027 como uma tabela
 
-Correções críticas de segurança isoladas podem ser lançadas a cada mês, de janeiro a outubro, para linhas de lançamento no suporte padrão ou estendido.
+Correções críticas de segurança isoladas podem ser liberadas quando aplicável para linhas de versão no suporte padrão ou estendido.
 
-| Data de lançamento | Versão | Patches de segurança | Patches de segurança isolados |
-| --- | --- | --- | --- |
-| Janeiro de 12 | Nenhum | 2.4.9-p1, 2.4.8-p6, 2.4.7-p11, 2.4.6-p16 | 2.4.5, 2.4.4 |
-| 8 de fevereiro | Nenhum | 2.4.9-p2, 2.4.8-p7, 2.4.7-p12, 2.4.6-p17 | 2.4.5, 2.4.4 |
-| 9 de março | Nenhum | 2.4.9-p3, 2.4.8-p8, 2.4.7-p13, 2.4.6-p18 | 2.4.5, 2.4.4 |
-| 13 de abril | 2.4.10-beta1 | 2.4.9-p4, 2.4.8-p9, 2.4.7-p14, 2.4.6-p19 | 2.4.5, 2.4.4 |
-| Maio de 11 | Nenhum | 2.4.9-p5, 2.4.8-p10, 2.4.7-p15, 2.4.6-p20 | 2.4.5, 2.4.4 |
-| 8 de junho | 2.4.10 | 2.4.9-p6, 2.4.8-p11, 2.4.7-p16, 2.4.6-p21 | Nenhum |
-| 13 de julho | Nenhum | 2.4.10-p1, 2.4.9-p7, 2.4.8-p12, 2.4.7-p17, 2.4.6-p22 | Nenhum |
-| 10 de agosto | Nenhum | 2.4.10-p2, 2.4.9-p8, 2.4.8-p13, 2.4.7-p18, 2.4.6-p23 | Nenhum |
-| 14 de setembro | Nenhum | 2.4.10-p3, 2.4.9-p9, 2.4.8-p14, 2.4.7-p19, 2.4.6-p24 | Nenhum |
-| 12 de outubro | Nenhum | 2.4.10-p4, 2.4.9-p10, 2.4.8-p15, 2.4.7-p20, 2.4.6-p25 | Nenhum |
-| 9 de novembro | | Nenhum | Nenhum |
-| 14 de dezembro | | Nenhum | Nenhum |
+| Data de lançamento | Versão | Patches de segurança | Patches de segurança isolados | Correções críticas de segurança isoladas |
+| --- | --- | --- | --- | --- |
+| Janeiro de 12 | Nenhum | 2.4.9-p1, 2.4.8-p6, 2.4.7-p11, 2.4.6-p16 | 2.4.5, 2.4.4 | Se aplicável |
+| 8 de fevereiro | Nenhum | 2.4.9-p2, 2.4.8-p7, 2.4.7-p12, 2.4.6-p17 | 2.4.5, 2.4.4 | Se aplicável |
+| 9 de março | Nenhum | 2.4.9-p3, 2.4.8-p8, 2.4.7-p13, 2.4.6-p18 | 2.4.5, 2.4.4 | Se aplicável |
+| 13 de abril | 2.4.10-beta1 | 2.4.9-p4, 2.4.8-p9, 2.4.7-p14, 2.4.6-p19 | 2.4.5, 2.4.4 | Se aplicável |
+| Maio de 11 | Nenhum | 2.4.9-p5, 2.4.8-p10, 2.4.7-p15, 2.4.6-p20 | 2.4.5, 2.4.4 | Se aplicável |
+| 8 de junho | 2.4.10 | 2.4.9-p6, 2.4.8-p11, 2.4.7-p16, 2.4.6-p21 | Nenhum | Se aplicável |
+| 13 de julho | Nenhum | 2.4.10-p1, 2.4.9-p7, 2.4.8-p12, 2.4.7-p17, 2.4.6-p22 | Nenhum | Se aplicável |
+| 10 de agosto | Nenhum | 2.4.10-p2, 2.4.9-p8, 2.4.8-p13, 2.4.7-p18, 2.4.6-p23 | Nenhum | Se aplicável |
+| 14 de setembro | Nenhum | 2.4.10-p3, 2.4.9-p9, 2.4.8-p14, 2.4.7-p19, 2.4.6-p24 | Nenhum | Se aplicável |
+| 12 de outubro | Nenhum | 2.4.10-p4, 2.4.9-p10, 2.4.8-p15, 2.4.7-p20, 2.4.6-p25 | Nenhum | Se aplicável |
+| 9 de novembro | Nenhum | Nenhum | Nenhum | Se aplicável |
+| 14 de dezembro | Nenhum | Nenhum | Nenhum | Se aplicável |
 
 +++
 
