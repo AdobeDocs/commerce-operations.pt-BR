@@ -55,7 +55,7 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 804108491f78be04dcd4d027c46be35701959c6f
+source-git-commit: 5e568796537da1e5ec6901ab1929e3148497bee6
 workflow-type: tm+mt
 source-wordcount: '754'
 ht-degree: 0%
@@ -81,7 +81,7 @@ O QPT v1.1.87 inclui os seguintes patches:
 1. **ACP2E-5326**: corrige o problema em que a reversão da chave de URL de uma categoria pai para seu valor padrão em uma exibição de repositório deixa caminhos de URL de subcategoria substituídos, mesmo quando correspondem aos valores usados para todas as exibições de repositório, a menos que uma subcategoria tenha sua própria substituição de chave de URL.
 1. **ACP2E-5411**: corrige o problema em que os tokens de acesso ativos de um usuário da empresa são revogados inesperadamente quando salvam as informações da conta.
 1. **ACP2E-5441**: corrige o problema em que os preços dos produtos GraphQL são retornados sem impostos quando **[!UICONTROL Display Product Prices in Catalog]** e **[!UICONTROL Display Shipping Amount]** são definidos como `Including Tax`.
-1. **ACP2E-5457**: corrige o problema em que os clientes não podem concluir o check-out de produtos quando o **[!UICONTROL Manage Stock]** está desabilitado durante o processamento de pedido simultâneo.
+1. **[ACP2E-5457](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5457.md)**: corrige o problema em que os clientes não podem concluir o check-out de produtos quando o **[!UICONTROL Manage Stock]** está desabilitado durante o processamento de pedido simultâneo.
 1. **ACP2E-5477**: corrige o problema em que a atualização de um catálogo compartilhado pode resultar em um tempo limite de espera de bloqueio enquanto as permissões de categoria são processadas simultaneamente.
 1. **ACP2E-5496**: corrige o problema em que o check-out exibe a taxa de remessa original em vez do valor de remessa negociado de US$ 0,00 no resumo do pedido de uma cotação negociável.
 1. **ACP2E-5498**: corrige o problema em que as solicitações do GraphQL para definir endereços de cobrança ou de remessa em um carrinho são rejeitadas quando o número de telefone é omitido, mesmo quando **[!UICONTROL Show Telephone]** está definido como `Optional`.
