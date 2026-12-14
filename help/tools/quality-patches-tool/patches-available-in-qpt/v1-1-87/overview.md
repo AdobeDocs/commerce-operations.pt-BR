@@ -55,9 +55,9 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: c4cf8355145c99133491607680cbb985d6151fc2
+source-git-commit: 5623ad9b0cf590284a92b1bdb3a232f33aa37d8b
 workflow-type: tm+mt
-source-wordcount: '755'
+source-wordcount: '758'
 ht-degree: 0%
 ---
 # Visão geral: [!DNL Quality Patches Tool] (QPT) v1.1.87
@@ -74,7 +74,7 @@ O QPT v1.1.87 inclui os seguintes patches:
 1. **[ACP2E-5346](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5346.md)**: corrige o problema em que a mutação do GraphQL updateCustomerV2 demora mais para responder à medida que a contagem de endereços salvos de um cliente aumenta, mesmo quando a atualização altera apenas um campo de conta.
 1. **[ACP2E-5305](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5305.md)**: Corrige o problema em que um erro de descontinuação do PHP 8.5 aparece ao criar ou editar uma alíquota de imposto.
 1. **[ACP2E-5320](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5320.md)**: corrige o problema em que uma atualização parcial de conta de cliente por meio da API redefine os atributos do cliente com valores padrão, mesmo quando esses atributos não estão incluídos na solicitação.
-1. **ACP2E-5367**: corrige o problema em que visitantes convidados correspondentes a um segmento de cliente causam uma fragmentação desnecessária do **[!UICONTROL Full Page Cache]**.
+1. **[ACP2E-5367](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5367.md)**: corrige um problema em que visitantes convidados correspondentes a um Segmento de Cliente causavam fragmentação desnecessária do Cache de Página Completa.
 1. **ACP2E-5375**: corrige o problema em que atualizações simultâneas em assinaturas para a mesma tabela de banco de dados podem falhar com um deadlock do banco de dados ou um *gatilho já existe* erro.
 1. **[ACP2E-5379](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5379.md)**: corrige o problema em que a visualização de um modelo de email com variáveis gera um erro.
 1. **ACP2E-5390**: corrige problemas com o gerenciamento de URLs de categoria, incluindo caminhos desatualizados de URLs de armazenamento após alterações de chave de URL, atualizações incorretas de caminho de URL ao redefinir chaves de URL para **[!UICONTROL Use Default Value]**, falhas ao mover categorias em armazenamentos com um grande número de substituições de URL e recálculos de caminho de URL ausentes para categorias movidas e suas subcategorias.
