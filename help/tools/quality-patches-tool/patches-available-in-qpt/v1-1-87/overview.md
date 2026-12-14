@@ -55,7 +55,7 @@ level_v2:
 topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: ab5b4e397517f00795f2b26bbc8b53c7ddf33d7c
+source-git-commit: 4a626a71013be5e53d4b5fa65ca2f2ce3bb252d5
 workflow-type: tm+mt
 source-wordcount: '754'
 ht-degree: 0%
@@ -71,7 +71,7 @@ O QPT v1.1.87 inclui os seguintes patches:
 1. **ACP2E-5252**: corrige o problema em que salvar um produto para uma exibição de loja específica como um usuário Administrador com permissões limitadas pode desabilitar o produto, mesmo que seu status esteja configurado no escopo global e não tenha sido alterado.
 1. **[ACP2E-5257](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5257.md)**: corrige o problema em que a adição de um produto ao carrinho é lenta para clientes que usam Catálogos Compartilhados, especialmente em lojas com grandes catálogos de produtos ou muitas atribuições de Catálogos Compartilhados.
 1. **ACP2E-5278**: corrige o problema em que a exportação de grandes conjuntos de dados para [!DNL Advanced Reporting] falha.
-1. **ACP2E-5305**: Corrige o problema em que um erro de descontinuação do PHP 8.5 aparece ao criar ou editar uma alíquota de imposto.
+1. **[ACP2E-5305](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5305.md)**: Corrige o problema em que um erro de descontinuação do PHP 8.5 aparece ao criar ou editar uma alíquota de imposto.
 1. **[ACP2E-5320](/help/tools/quality-patches-tool/patches-available-in-qpt/v1-1-87/acp2e-5320.md)**: corrige o problema em que uma atualização parcial de conta de cliente por meio da API redefine os atributos do cliente com valores padrão, mesmo quando esses atributos não estão incluídos na solicitação.
 1. **ACP2E-5346**: corrige o problema em que a mutação do GraphQL `updateCustomerV2` demora mais para responder à medida que a contagem de endereços salvos de um cliente aumenta, mesmo quando a atualização altera apenas um campo de conta.
 1. **ACP2E-5367**: corrige o problema em que visitantes convidados correspondentes a um segmento de cliente causam uma fragmentação desnecessária do **[!UICONTROL Full Page Cache]**.
